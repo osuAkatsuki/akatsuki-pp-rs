@@ -24,6 +24,7 @@ All gates use **`to_bits()` equality** (no tolerance). Run: `cargo nextest run`.
 ## Reference gates
 
 - Regenerate C# refs: `python scripts/gen_ext_refs.py <mode> scripts/manifest[.mode].txt tests/data/ext_refs[mode].rs` where `<mode>` is `osu` (manifest `scripts/manifest.txt`), `mania` (`scripts/manifest_mania.txt`) or `catch` (`scripts/manifest_catch.txt`), plus `python scripts/gen_ext_acc_refs.py scripts/manifest.txt tests/data/ext_acc_refs.rs`. All shell out to `dotnet run --no-build -- simulate <mode> ...` in the sibling `../osu-tools/PerformanceCalculator` repo.
+- Committed refs come from Linux x86_64, the platform CI tests on: push the branch to `regenerate-references`, which runs `.github/workflows/references.yml`, and commit the files from its `references` artifact. Other platforms' math libraries round some results differently in the last bit, so refs generated on them fail the gates on CI.
 - Map selection: `python scripts/select_maps.py <beatmaps_dir> [max_samples] [mode]` buckets candidates by difficulty/rate/structure per mode (mania columns come from `CircleSize`, same as both decoders).
 - A gate failure means: assume the Rust port is wrong. Only regenerate refs after confirming the C# CLI output is correct by hand.
 - All gates cover the same 7 fixed mod combos (NM, HR, DT, HD, FL, HD+EZ, HD+FL); the combo list is mirrored in `gen_ext_refs.py` and `gen_ext_acc_refs.py` — change both together.
