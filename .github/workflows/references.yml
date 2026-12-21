@@ -1,9 +1,10 @@
 name: Regenerate C# references
 
 # The bit-exact gates compare against osu!'s own values, and math libraries round some results
-# differently in the last bit on different platforms. So the references come from the platform the
-# tests run on, Linux x86_64, which is also what osu!'s servers and Akatsuki run. Push the branch to
-# `regenerate-references` to run this, then commit the files from its `references` artifact.
+# differently in the last bit on different platforms and builds. osu!'s pp processor
+# (ppy/osu-queue-score-statistics) runs on Microsoft's .NET 10 runtime image, Ubuntu 24.04 on x86_64,
+# so the references come from that image's SDK. Push the branch to `regenerate-references` to run
+# this, then commit the files from its `references` artifact.
 on:
   push:
     branches: [regenerate-references]
@@ -13,8 +14,12 @@ jobs:
   references:
     name: References
     runs-on: ubuntu-latest
+    container: mcr.microsoft.com/dotnet/sdk:10.0
 
     steps:
+      - name: Install Python and a C toolchain
+        run: apt-get update && apt-get install -y --no-install-recommends python3 build-essential curl ca-certificates
+
       - name: Checkout project
         uses: actions/checkout@v4
         with:
@@ -29,10 +34,10 @@ jobs:
           ref: d75057ee4e4b3bfd76eda9123657040bf26b6c5b
           path: osu-tools
 
-      - name: Install .NET
-        uses: actions/setup-dotnet@v4
+      - name: Install stable toolchain
+        uses: dtolnay/rust-toolchain@stable
         with:
-          dotnet-version: "10.0.x"
+          components: rustfmt
 
       - name: Build osu-tools
         run: dotnet build osu-tools/PerformanceCalculator
@@ -51,3 +56,7 @@ jobs:
         with:
           name: references
           path: rosu-pp/tests/data/*.rs
+
+      - name: Run the gates against them
+        working-directory: rosu-pp
+        run: cargo test --test difficulty --test performance ext_

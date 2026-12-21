@@ -31,8 +31,14 @@ jobs:
   default:
     name: Default tests
     runs-on: ubuntu-latest
+    # The bit-exact gates' references come from osu!'s server image, Ubuntu 24.04 on x86_64, and newer
+    # Ubuntu builds of the math library round some last bits differently.
+    container: ubuntu:24.04
 
     steps:
+      - name: Install a C toolchain
+        run: apt-get update && apt-get install -y --no-install-recommends build-essential curl ca-certificates git
+
       - name: Checkout project
         uses: actions/checkout@v4
 

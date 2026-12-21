@@ -242,7 +242,7 @@ impl AssertEq for ManiaPerformanceAttributes {
 #[test]
 #[cfg_attr(
     not(all(target_os = "linux", target_arch = "x86_64")),
-    ignore = "its references come from osu! on Linux x86_64, and other platforms round some last bits differently"
+    ignore = "its references come from osu!'s server image, Ubuntu 24.04 on x86_64, and other platforms round some last bits differently"
 )]
 fn ext_osu() {
     for ext in EXT_REFS {
@@ -281,7 +281,7 @@ fn ext_osu() {
 #[test]
 #[cfg_attr(
     not(all(target_os = "linux", target_arch = "x86_64")),
-    ignore = "its references come from osu! on Linux x86_64, and other platforms round some last bits differently"
+    ignore = "its references come from osu!'s server image, Ubuntu 24.04 on x86_64, and other platforms round some last bits differently"
 )]
 fn ext_acc_osu() {
     for ext in EXT_ACC_REFS {
@@ -322,7 +322,7 @@ fn ext_acc_osu() {
 #[test]
 #[cfg_attr(
     not(all(target_os = "linux", target_arch = "x86_64")),
-    ignore = "its references come from osu! on Linux x86_64, and other platforms round some last bits differently"
+    ignore = "its references come from osu!'s server image, Ubuntu 24.04 on x86_64, and other platforms round some last bits differently"
 )]
 fn ext_mania() {
     for ext in MANIA_EXT_REFS {
@@ -360,7 +360,7 @@ fn ext_mania() {
 #[test]
 #[cfg_attr(
     not(all(target_os = "linux", target_arch = "x86_64")),
-    ignore = "its references come from osu! on Linux x86_64, and other platforms round some last bits differently"
+    ignore = "its references come from osu!'s server image, Ubuntu 24.04 on x86_64, and other platforms round some last bits differently"
 )]
 fn ext_catch() {
     for ext in CATCH_EXT_REFS {
