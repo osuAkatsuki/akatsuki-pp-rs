@@ -1,10 +1,7 @@
 use crate::{
     GameMods,
     taiko::{TaikoDifficultyAttributes, TaikoPerformanceAttributes, TaikoScoreState},
-    util::{
-        difficulty::{erf, erf_inv, logistic, reverse_lerp},
-        float_ext::FloatExt,
-    },
+    util::difficulty::{SQRT2, erf, erf_inv, logistic, pow, pow_count, powf, reverse_lerp},
 };
 
 pub(super) struct TaikoPerformanceCalculator<'mods> {
@@ -71,7 +68,7 @@ impl TaikoPerformanceCalculator<'_> {
             return 0.0;
         };
 
-        if FloatExt::eq(total_difficult_hits, 0.0) {
+        if total_difficult_hits == 0.0 {
             return 0.0;
         }
 
@@ -93,14 +90,14 @@ impl TaikoPerformanceCalculator<'_> {
                 estimated_unstable_rate,
                 (rhythm_expected_unstable_rate + rhythm_maximum_unstable_rate) / 2.0,
                 10.0 / (rhythm_maximum_unstable_rate - rhythm_expected_unstable_rate),
-                Some(0.25 * f64::powf(rhythm_factor, 3.0)),
+                Some(0.25 * pow(rhythm_factor, 3)),
             );
 
         let base_difficulty = 5.0 * f64::max(1.0, attrs.stars * rhythm_penalty / 0.11) - 4.0;
 
         let mut difficulty_value = f64::min(
-            f64::powf(base_difficulty, 3.0) / 69052.51,
-            f64::powf(base_difficulty, 2.25) / 1250.0,
+            pow(base_difficulty, 3) / 69052.51,
+            powf(base_difficulty, 2.25) / 1250.0,
         );
 
         difficulty_value *= 1.0 + 0.10 * f64::max(0.0, self.attrs.stars - 10.0);
@@ -111,7 +108,7 @@ impl TaikoPerformanceCalculator<'_> {
 
         // * Scales miss penalty by the total difficult hits of a map, making misses more punishing on maps with less total difficulty.
         let miss_penalty = 0.97 + 0.03 * total_difficult_hits / (total_difficult_hits + 1500.0);
-        difficulty_value *= f64::powf(miss_penalty, f64::from(self.state.hitresults.misses));
+        difficulty_value *= pow_count(miss_penalty, self.state.hitresults.misses);
 
         if self.mods.hd() {
             let mut hidden_bonus = if self.attrs.is_convert { 0.025 } else { 0.1 };
@@ -145,8 +142,10 @@ impl TaikoPerformanceCalculator<'_> {
             f64::from(500) - f64::from(100) * (self.attrs.mono_stamina_factor * f64::from(3));
 
         difficulty_value
-            * (erf(mono_acc_scaling_shift / (f64::sqrt(2.0) * estimated_unstable_rate)))
-                .powf(mono_acc_scaling_exponent)
+            * powf(
+                erf(mono_acc_scaling_shift / (SQRT2 * estimated_unstable_rate)),
+                mono_acc_scaling_exponent,
+            )
     }
 
     fn compute_accuracy_value(
@@ -162,12 +161,11 @@ impl TaikoPerformanceCalculator<'_> {
             return 0.0;
         }
 
-        let mut accuracy_value = 470.0 * f64::powf(0.9885, estimated_unstable_rate);
+        let mut accuracy_value = 470.0 * powf(0.9885, estimated_unstable_rate);
 
         // * Scales up the bonus for lower unstable rate as star rating increases.
-        accuracy_value *= 1.0
-            + f64::powf(50.0 / estimated_unstable_rate, 2.0) * f64::powf(self.attrs.stars, 2.8)
-                / 600.0;
+        accuracy_value *=
+            1.0 + pow(50.0 / estimated_unstable_rate, 2) * powf(self.attrs.stars, 2.8) / 600.0;
 
         if self.mods.hd() && !self.attrs.is_convert {
             accuracy_value *= 1.075;
@@ -177,7 +175,7 @@ impl TaikoPerformanceCalculator<'_> {
         accuracy_value *= 1.0 + 0.3 * total_difficult_hits / (total_difficult_hits + 4000.0);
 
         // * Applies a bonus to maps with more total memory required with HDFL.
-        let memory_length_bonus = f64::min(1.15, f64::powf(self.total_hits() / 1500.0, 0.3));
+        let memory_length_bonus = f64::min(1.15, powf(self.total_hits() / 1500.0, 0.3));
 
         if self.mods.fl() && self.mods.hd() && !self.attrs.is_convert {
             accuracy_value *= f64::max(1.0, 1.05 * memory_length_bonus);
@@ -204,7 +202,7 @@ impl TaikoPerformanceCalculator<'_> {
             - Z / (n + Z * Z) * f64::sqrt(n * p * (1.0 - p) + Z * Z / 4.0);
 
         // * We can be 99% confident that the deviation is not higher than:
-        self.attrs.great_hit_window / (f64::sqrt(2.0) * erf_inv(p_lower_bound))
+        self.attrs.great_hit_window / (SQRT2 * erf_inv(p_lower_bound))
     }
 
     const fn total_hits(&self) -> f64 {

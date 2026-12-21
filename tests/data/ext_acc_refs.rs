@@ -31,7 +31,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 110,
         performance: &[
             ("accuracy", Some("4.991930341747073")),
-            ("aim", Some("6.5118037733315575")),
+            ("aim", Some("6.5118101654715606")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -39,7 +39,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("2.0090909090909093")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("12.864469771497278")),
+            ("pp", Some("12.864476535706853")),
             ("reading", Some("0.06066178637950069")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.9084606815867885")),
@@ -60,7 +60,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 110,
         performance: &[
             ("accuracy", Some("14.257427496543226")),
-            ("aim", Some("12.376783461518635")),
+            ("aim", Some("12.376794567389071")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -68,7 +68,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("2.0090909090909093")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("29.01544447777402")),
+            ("pp", Some("29.015456030654878")),
             ("reading", Some("0.0")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("1.3201743317860928")),
@@ -89,7 +89,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 110,
         performance: &[
             ("accuracy", Some("13.76729916856981")),
-            ("aim", Some("14.58981309688074")),
+            ("aim", Some("14.589819515274323")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -97,7 +97,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("2.0090909090909093")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("32.665743813311714")),
+            ("pp", Some("32.665750520830436")),
             ("reading", Some("0.06756783318215255")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("3.4017029532113083")),
@@ -118,7 +118,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 110,
         performance: &[
             ("accuracy", Some("4.991930341747073")),
-            ("aim", Some("6.5118037733315575")),
+            ("aim", Some("6.5118101654715606")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -126,7 +126,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("2.0090909090909093")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("17.264791282938376")),
+            ("pp", Some("17.264797851043788")),
             ("reading", Some("4.8258569002080245")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.9084606815867885")),
@@ -147,7 +147,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 110,
         performance: &[
             ("accuracy", Some("4.991930341747073")),
-            ("aim", Some("6.5118037733315575")),
+            ("aim", Some("6.5118101654715606")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -155,7 +155,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("2.0090909090909093")),
             ("flashlight", Some("0.5109260112964698")),
-            ("pp", Some("13.244979326403127")),
+            ("pp", Some("13.244986070924197")),
             ("reading", Some("0.06066178637950069")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.9084606815867885")),
@@ -176,7 +176,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 110,
         performance: &[
             ("accuracy", Some("1.4169069489139063")),
-            ("aim", Some("3.2838259639163607")),
+            ("aim", Some("3.283827441804115")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -184,7 +184,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("2.0090909090909093")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("12.351869475491398")),
+            ("pp", Some("12.351870941869702")),
             ("reading", Some("6.828304534933832")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.6098745725922275")),
@@ -205,15 +205,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 110,
         performance: &[
             ("accuracy", Some("4.991930341747073")),
-            ("aim", Some("6.5118037733315575")),
+            ("aim", Some("6.5118101654715606")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.0090909090909093"),
             ),
             ("effective_miss_count", Some("2.0090909090909093")),
-            ("flashlight", Some("0.6552310961960006")),
-            ("pp", Some("17.370635249241914")),
+            ("flashlight", Some("0.6569915299743034")),
+            ("pp", Some("17.37095457195611")),
             ("reading", Some("4.8258569002080245")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.9084606815867885")),
@@ -234,12 +234,12 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 234,
         performance: &[
             ("accuracy", Some("31.898871494514715")),
-            ("aim", Some("8.73899183172645")),
+            ("aim", Some("8.738995140027106")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             ("combo_based_estimated_miss_count", Some("2.02991452991453")),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("45.190730324827285")),
+            ("pp", Some("45.190733504526214")),
             ("reading", Some("0.09627361542298368")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("2.1929180865565283")),
@@ -260,12 +260,12 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 234,
         performance: &[
             ("accuracy", Some("31.898871494514715")),
-            ("aim", Some("14.611127869400455")),
+            ("aim", Some("14.611133592362414")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             ("combo_based_estimated_miss_count", Some("2.02991452991453")),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("50.959662678700774")),
+            ("pp", Some("50.95966840015476")),
             ("reading", Some("0.09674977870271147")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("2.1929180865565283")),
@@ -286,12 +286,12 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 234,
         performance: &[
             ("accuracy", Some("50.266286585416424")),
-            ("aim", Some("21.90506462880335")),
+            ("aim", Some("21.905077654119296")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             ("combo_based_estimated_miss_count", Some("2.02991452991453")),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("108.46150280059277")),
+            ("pp", Some("108.46151537405827")),
             ("reading", Some("27.484985669216787")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.486351164929633")),
@@ -312,12 +312,12 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 234,
         performance: &[
             ("accuracy", Some("31.898871494514715")),
-            ("aim", Some("8.73899183172645")),
+            ("aim", Some("8.738995140027106")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             ("combo_based_estimated_miss_count", Some("2.02991452991453")),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("48.9982512185822")),
+            ("pp", Some("48.99825437266346")),
             ("reading", Some("4.718921694208335")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("2.1929180865565283")),
@@ -338,12 +338,12 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 234,
         performance: &[
             ("accuracy", Some("31.898871494514715")),
-            ("aim", Some("8.73899183172645")),
+            ("aim", Some("8.738995140027106")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             ("combo_based_estimated_miss_count", Some("2.02991452991453")),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("5.7891525866843105")),
-            ("pp", Some("50.01992653216223")),
+            ("pp", Some("50.01992967974118")),
             ("reading", Some("0.09627361542298368")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("2.1929180865565283")),
@@ -364,12 +364,12 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 234,
         performance: &[
             ("accuracy", Some("3.9104794552380953")),
-            ("aim", Some("5.088870312619674")),
+            ("aim", Some("5.088872100289919")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             ("combo_based_estimated_miss_count", Some("2.02991452991453")),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("24.948504609928193")),
+            ("pp", Some("24.94850633729643")),
             ("reading", Some("14.49929537587795")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.9701679063083517")),
@@ -390,12 +390,12 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 234,
         performance: &[
             ("accuracy", Some("31.898871494514715")),
-            ("aim", Some("8.73899183172645")),
+            ("aim", Some("8.738995140027106")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             ("combo_based_estimated_miss_count", Some("2.02991452991453")),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("6.950441536120756")),
-            ("pp", Some("54.852129414713474")),
+            ("pp", Some("54.85213253339903")),
             ("reading", Some("4.718921694208335")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("2.1929180865565283")),
@@ -416,7 +416,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 298,
         performance: &[
             ("accuracy", Some("1.0754549984981046")),
-            ("aim", Some("6.990430629080698")),
+            ("aim", Some("6.9904307884552646")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -424,7 +424,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("4.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("13.290630871033297")),
+            ("pp", Some("13.290631040332407")),
             ("reading", Some("4.197355725935013")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.7960477659705855")),
@@ -445,7 +445,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 298,
         performance: &[
             ("accuracy", Some("1.5258662278118855")),
-            ("aim", Some("8.298736994117943")),
+            ("aim", Some("8.298737191672162")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -453,7 +453,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("4.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("15.72817602457043")),
+            ("pp", Some("15.728176234493175")),
             ("reading", Some("4.770716769072854")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.8773689300423031")),
@@ -474,7 +474,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 298,
         performance: &[
             ("accuracy", Some("5.1910023475813905")),
-            ("aim", Some("17.94051082801981")),
+            ("aim", Some("17.940512439284408")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -482,7 +482,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("4.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("31.74137886798838")),
+            ("pp", Some("31.741380591949998")),
             ("reading", Some("5.078621475016575")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("3.1682020301337577")),
@@ -503,7 +503,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 298,
         performance: &[
             ("accuracy", Some("1.0754549984981046")),
-            ("aim", Some("6.990430629080698")),
+            ("aim", Some("6.9904307884552646")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -511,7 +511,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("4.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("29.365300043595152")),
+            ("pp", Some("29.365300199991204")),
             ("reading", Some("19.33173202215067")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.7960477659705855")),
@@ -532,7 +532,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 298,
         performance: &[
             ("accuracy", Some("1.0754549984981046")),
-            ("aim", Some("6.990430629080698")),
+            ("aim", Some("6.9904307884552646")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -540,7 +540,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("4.0")),
             ("flashlight", Some("2.585708140086697")),
-            ("pp", Some("14.611024110167323")),
+            ("pp", Some("14.611024277870456")),
             ("reading", Some("4.197355725935013")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.7960477659705855")),
@@ -561,7 +561,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 298,
         performance: &[
             ("accuracy", Some("0.7067782565394377")),
-            ("aim", Some("5.458650971820836")),
+            ("aim", Some("5.45865109765184")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -569,7 +569,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("4.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("27.68171650584378")),
+            ("pp", Some("27.68171662701981")),
             ("reading", Some("19.485939802735345")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.7113092418133443")),
@@ -590,15 +590,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 298,
         performance: &[
             ("accuracy", Some("1.0754549984981046")),
-            ("aim", Some("6.990430629080698")),
+            ("aim", Some("6.9904307884552646")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.0134228187919465"),
             ),
             ("effective_miss_count", Some("4.0")),
-            ("flashlight", Some("3.9161205293898433")),
-            ("pp", Some("30.08196070469182")),
+            ("flashlight", Some("3.961286985625589")),
+            ("pp", Some("30.091047175878458")),
             ("reading", Some("19.33173202215067")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.7960477659705855")),
@@ -619,7 +619,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 148,
         performance: &[
             ("accuracy", Some("1.786041830052891")),
-            ("aim", Some("4.862468345504132")),
+            ("aim", Some("4.862470465613713")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -627,7 +627,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("8.853674743193572")),
+            ("pp", Some("8.853677005083465")),
             ("reading", Some("1.291121829894417")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.8236239312865663")),
@@ -648,7 +648,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 148,
         performance: &[
             ("accuracy", Some("3.5953407979252443")),
-            ("aim", Some("9.36987001387135")),
+            ("aim", Some("9.369876225451305")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -656,7 +656,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("14.746375177172952")),
+            ("pp", Some("14.746381901467641")),
             ("reading", Some("0.22868009393478608")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("1.0316937522448422")),
@@ -677,7 +677,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 148,
         performance: &[
             ("accuracy", Some("6.516452504279005")),
-            ("aim", Some("13.179741451116012")),
+            ("aim", Some("13.179746046204382")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -685,7 +685,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("24.57785017772685")),
+            ("pp", Some("24.57785506841528")),
             ("reading", Some("0.9678121093221519")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("3.5296429747219333")),
@@ -706,7 +706,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 148,
         performance: &[
             ("accuracy", Some("1.786041830052891")),
-            ("aim", Some("4.862468345504132")),
+            ("aim", Some("4.862470465613713")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -714,7 +714,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("21.667293180827706")),
+            ("pp", Some("21.66729524907923")),
             ("reading", Some("13.57488360625998")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.8236239312865663")),
@@ -735,7 +735,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 148,
         performance: &[
             ("accuracy", Some("1.786041830052891")),
-            ("aim", Some("4.862468345504132")),
+            ("aim", Some("4.862470465613713")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -743,7 +743,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.9647744625718729")),
-            ("pp", Some("9.429544338640726")),
+            ("pp", Some("9.429546586322097")),
             ("reading", Some("1.291121829894417")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.8236239312865663")),
@@ -764,7 +764,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 148,
         performance: &[
             ("accuracy", Some("0.7713891071871702")),
-            ("aim", Some("2.3734300678088815")),
+            ("aim", Some("2.373432026158552")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -772,7 +772,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("20.099674803228087")),
+            ("pp", Some("20.09967659486013")),
             ("reading", Some("15.232326155158274")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.6413961881387864")),
@@ -793,15 +793,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 148,
         performance: &[
             ("accuracy", Some("1.786041830052891")),
-            ("aim", Some("4.862468345504132")),
+            ("aim", Some("4.862470465613713")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.0135135135135136"),
             ),
             ("effective_miss_count", Some("3.0")),
-            ("flashlight", Some("1.2830495910079536")),
-            ("pp", Some("21.883939867454004")),
+            ("flashlight", Some("1.2999560192621447")),
+            ("pp", Some("21.88708258180124")),
             ("reading", Some("13.57488360625998")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.8236239312865663")),
@@ -822,7 +822,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 351,
         performance: &[
             ("accuracy", Some("13.940999594702804")),
-            ("aim", Some("33.28249121683252")),
+            ("aim", Some("33.282517114929334")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -830,7 +830,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("11.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("59.12816158922898")),
+            ("pp", Some("59.128189287319266")),
             ("reading", Some("3.9163153934278694")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("7.077204711323347")),
@@ -851,7 +851,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 351,
         performance: &[
             ("accuracy", Some("32.27840294463486")),
-            ("aim", Some("56.20018343158807")),
+            ("aim", Some("56.2002612381746")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -859,7 +859,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("11.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("102.31841275121971")),
+            ("pp", Some("102.31849576201869")),
             ("reading", Some("0.18806182840406427")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("10.695059614855687")),
@@ -880,7 +880,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 351,
         performance: &[
             ("accuracy", Some("29.062620655580016")),
-            ("aim", Some("94.67930579625589")),
+            ("aim", Some("94.67937323162393")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -888,7 +888,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("11.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("164.86713464024353")),
+            ("pp", Some("164.86720690718266")),
             ("reading", Some("6.562314982561183")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("31.59919916017728")),
@@ -909,7 +909,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 351,
         performance: &[
             ("accuracy", Some("13.940999594702804")),
-            ("aim", Some("33.28249121683252")),
+            ("aim", Some("33.282517114929334")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -917,7 +917,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("11.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("74.19848555513494")),
+            ("pp", Some("74.19851263146268")),
             ("reading", Some("19.8459703488416")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("7.077204711323347")),
@@ -938,7 +938,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 351,
         performance: &[
             ("accuracy", Some("13.940999594702804")),
-            ("aim", Some("33.28249121683252")),
+            ("aim", Some("33.282517114929334")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -946,7 +946,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("11.0")),
             ("flashlight", Some("18.244595253653305")),
-            ("pp", Some("75.6190407102632")),
+            ("pp", Some("75.61906773529104")),
             ("reading", Some("3.9163153934278694")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("7.077204711323347")),
@@ -967,7 +967,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 351,
         performance: &[
             ("accuracy", Some("2.6005048386399414")),
-            ("aim", Some("20.76847339762272")),
+            ("aim", Some("20.768486953978304")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -975,7 +975,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("11.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("76.84597214303011")),
+            ("pp", Some("76.84598561593158")),
             ("reading", Some("47.48770902076044")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("3.4235382334350324")),
@@ -996,15 +996,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 351,
         performance: &[
             ("accuracy", Some("13.940999594702804")),
-            ("aim", Some("33.28249121683252")),
+            ("aim", Some("33.282517114929334")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.022792022792023"),
             ),
             ("effective_miss_count", Some("11.0")),
-            ("flashlight", Some("26.234830436498548")),
-            ("pp", Some("98.19188679220683")),
+            ("flashlight", Some("25.96293130456763")),
+            ("pp", Some("97.9221007814885")),
             ("reading", Some("19.8459703488416")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("7.077204711323347")),
@@ -1025,7 +1025,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 484,
         performance: &[
             ("accuracy", Some("2.967259023594514")),
-            ("aim", Some("71.3029058123997")),
+            ("aim", Some("71.30291892071367")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1033,7 +1033,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("87.9648790744403")),
+            ("pp", Some("87.9648936145088")),
             ("reading", Some("4.236088742346507")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("3.5707893170627716")),
@@ -1054,7 +1054,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 484,
         performance: &[
             ("accuracy", Some("5.973156533083693")),
-            ("aim", Some("95.08269212799716")),
+            ("aim", Some("95.08271014502954")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1062,7 +1062,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("115.40817774210883")),
+            ("pp", Some("115.40819775959666")),
             ("reading", Some("1.1306349453316256")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("4.770939188842624")),
@@ -1083,7 +1083,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 484,
         performance: &[
             ("accuracy", Some("10.826175607865993")),
-            ("aim", Some("189.38166128347612")),
+            ("aim", Some("189.3816993335735")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1091,7 +1091,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("248.65885877998818")),
+            ("pp", Some("248.6589007239063")),
             ("reading", Some("16.605434917532758")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("18.93854508961308")),
@@ -1112,7 +1112,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 484,
         performance: &[
             ("accuracy", Some("2.967259023594514")),
-            ("aim", Some("71.3029058123997")),
+            ("aim", Some("71.30291892071367")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1120,7 +1120,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("102.5034014143342")),
+            ("pp", Some("102.50341573369249")),
             ("reading", Some("20.116451752805958")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("3.5707893170627716")),
@@ -1141,7 +1141,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 484,
         performance: &[
             ("accuracy", Some("2.967259023594514")),
-            ("aim", Some("71.3029058123997")),
+            ("aim", Some("71.30291892071367")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1149,7 +1149,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("47.09688868392362")),
-            ("pp", Some("132.53764118788206")),
+            ("pp", Some("132.53765514396238")),
             ("reading", Some("4.236088742346507")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("3.5707893170627716")),
@@ -1170,7 +1170,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 484,
         performance: &[
             ("accuracy", Some("1.281555252788152")),
-            ("aim", Some("49.76877260640642")),
+            ("aim", Some("49.76878168217424")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1178,7 +1178,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("138.67059260145874")),
+            ("pp", Some("138.6706018808708")),
             ("reading", Some("79.18095963206838")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("2.7095938363731444")),
@@ -1199,15 +1199,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 484,
         performance: &[
             ("accuracy", Some("2.967259023594514")),
-            ("aim", Some("71.3029058123997")),
+            ("aim", Some("71.30291892071367")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.0144628099173554"),
             ),
             ("effective_miss_count", Some("14.0")),
-            ("flashlight", Some("69.62501645098659")),
-            ("pp", Some("169.6183014784864")),
+            ("flashlight", Some("65.90507759727225")),
+            ("pp", Some("165.76955878660473")),
             ("reading", Some("20.116451752805958")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("3.5707893170627716")),
@@ -1228,7 +1228,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 662,
         performance: &[
             ("accuracy", Some("13.99558058109602")),
-            ("aim", Some("41.055179484157335")),
+            ("aim", Some("41.05522704266147")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1236,7 +1236,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("19.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("66.22627832292265")),
+            ("pp", Some("66.22632968017493")),
             ("reading", Some("0.8257458323638098")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.377242856209989")),
@@ -1257,7 +1257,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 662,
         performance: &[
             ("accuracy", Some("39.97270830048674")),
-            ("aim", Some("58.5312378222169")),
+            ("aim", Some("58.53131338655055")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1265,7 +1265,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("19.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("115.61110384476724")),
+            ("pp", Some("115.61118380895147")),
             ("reading", Some("0.37946385545365685")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("13.872409669685695")),
@@ -1286,7 +1286,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 662,
         performance: &[
             ("accuracy", Some("31.290796737019168")),
-            ("aim", Some("119.15093851150158")),
+            ("aim", Some("119.15105724801393")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1294,7 +1294,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("19.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("205.95520140392475")),
+            ("pp", Some("205.95532874150467")),
             ("reading", Some("8.088880498821917")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("43.50679834177629")),
@@ -1315,7 +1315,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 662,
         performance: &[
             ("accuracy", Some("13.99558058109602")),
-            ("aim", Some("41.055179484157335")),
+            ("aim", Some("41.05522704266147")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1323,7 +1323,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("19.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("79.86687821759821")),
+            ("pp", Some("79.86692862196314")),
             ("reading", Some("16.027390469912444")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.377242856209989")),
@@ -1344,7 +1344,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 662,
         performance: &[
             ("accuracy", Some("13.99558058109602")),
-            ("aim", Some("41.055179484157335")),
+            ("aim", Some("41.05522704266147")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1352,7 +1352,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("19.0")),
             ("flashlight", Some("32.54854169800452")),
-            ("pp", Some("96.82021530152188")),
+            ("pp", Some("96.82026474490922")),
             ("reading", Some("0.8257458323638098")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.377242856209989")),
@@ -1373,7 +1373,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 662,
         performance: &[
             ("accuracy", Some("3.0027858319433314")),
-            ("aim", Some("29.73569532192592")),
+            ("aim", Some("29.73572889959053")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1381,11 +1381,11 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("19.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("104.1333934727517")),
+            ("pp", Some("104.13342702789802")),
             ("reading", Some("63.658308252488744")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("4.126531039381059")),
-            ("speed_deviation", Some("56.40460120371056")),
+            ("speed_deviation", Some("56.40460120371057")),
             ("speed_estimated_slider_breaks", Some("0.0")),
         ],
     },
@@ -1402,15 +1402,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 662,
         performance: &[
             ("accuracy", Some("13.99558058109602")),
-            ("aim", Some("41.055179484157335")),
+            ("aim", Some("41.05522704266147")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.010574018126888"),
             ),
             ("effective_miss_count", Some("19.0")),
-            ("flashlight", Some("44.705128575689606")),
-            ("pp", Some("122.32471135900757")),
+            ("flashlight", Some("43.649827037161046")),
+            ("pp", Some("121.24462869668312")),
             ("reading", Some("16.027390469912444")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.377242856209989")),
@@ -1431,7 +1431,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1357,
         performance: &[
             ("accuracy", Some("28.18505634795992")),
-            ("aim", Some("70.92957512747543")),
+            ("aim", Some("70.92963335797468")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1439,7 +1439,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("37.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("118.11314283255841")),
+            ("pp", Some("118.11320551461802")),
             ("reading", Some("1.309083231770823")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("14.335222224431005")),
@@ -1460,7 +1460,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1357,
         performance: &[
             ("accuracy", Some("42.88722729074626")),
-            ("aim", Some("94.61945417486412")),
+            ("aim", Some("94.61952247564626")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1468,7 +1468,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("37.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("160.62921852199958")),
+            ("pp", Some("160.6292919025723")),
             ("reading", Some("0.7986530464868655")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("17.487036555686934")),
@@ -1489,7 +1489,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1357,
         performance: &[
             ("accuracy", Some("51.0846095947")),
-            ("aim", Some("200.1281124103663")),
+            ("aim", Some("200.1282798641818")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1497,7 +1497,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("37.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("343.1954111898036")),
+            ("pp", Some("343.19559091606567")),
             ("reading", Some("19.180494504380977")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("66.83947723577072")),
@@ -1518,7 +1518,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1357,
         performance: &[
             ("accuracy", Some("28.18505634795992")),
-            ("aim", Some("70.92957512747543")),
+            ("aim", Some("70.92963335797468")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1526,7 +1526,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("37.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("132.55888164339328")),
+            ("pp", Some("132.55894360635938")),
             ("reading", Some("18.035165717423943")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("14.335222224431005")),
@@ -1547,7 +1547,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1357,
         performance: &[
             ("accuracy", Some("28.18505634795992")),
-            ("aim", Some("70.92957512747543")),
+            ("aim", Some("70.92963335797468")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1555,7 +1555,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("37.0")),
             ("flashlight", Some("54.38840553077023")),
-            ("pp", Some("168.96574995263666")),
+            ("pp", Some("168.9658104300512")),
             ("reading", Some("1.309083231770823")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("14.335222224431005")),
@@ -1576,7 +1576,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1357,
         performance: &[
             ("accuracy", Some("4.262144091747389")),
-            ("aim", Some("47.780891193785365")),
+            ("aim", Some("47.78095401494716")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1584,7 +1584,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("37.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("140.63928544507198")),
+            ("pp", Some("140.63934932443354")),
             ("reading", Some("78.38891015733265")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("5.931201889147541")),
@@ -1605,15 +1605,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1357,
         performance: &[
             ("accuracy", Some("28.18505634795992")),
-            ("aim", Some("70.92957512747543")),
+            ("aim", Some("70.92963335797468")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.004421518054532"),
             ),
             ("effective_miss_count", Some("37.0")),
-            ("flashlight", Some("78.38949753614493")),
-            ("pp", Some("207.3276240935375")),
+            ("flashlight", Some("72.62131950712033")),
+            ("pp", Some("201.41307014762282")),
             ("reading", Some("18.035165717423943")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("14.335222224431005")),
@@ -1634,7 +1634,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 237,
         performance: &[
             ("accuracy", Some("1.490988032616431")),
-            ("aim", Some("3.363593727619901")),
+            ("aim", Some("3.3635974394766426")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1642,7 +1642,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("5.307387870204455")),
+            ("pp", Some("5.307391887403116")),
             ("reading", Some("0.0")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.21810000013820935")),
@@ -1663,7 +1663,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 237,
         performance: &[
             ("accuracy", Some("2.6094735976617596")),
-            ("aim", Some("4.130828662482554")),
+            ("aim", Some("4.130833702908648")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1671,11 +1671,11 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("7.291790830814572")),
+            ("pp", Some("7.2917962250187935")),
             ("reading", Some("0.0")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.25186651029938373")),
-            ("speed_deviation", Some("49.43683737514838")),
+            ("speed_deviation", Some("49.43683737514837")),
             ("speed_estimated_slider_breaks", Some("0.0")),
         ],
     },
@@ -1692,7 +1692,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 237,
         performance: &[
             ("accuracy", Some("6.256961073582992")),
-            ("aim", Some("8.0714229353611")),
+            ("aim", Some("8.071432361581063")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1700,7 +1700,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("15.728128885909047")),
+            ("pp", Some("15.728138874511098")),
             ("reading", Some("0.0")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.8418505596281374")),
@@ -1721,7 +1721,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 237,
         performance: &[
             ("accuracy", Some("1.490988032616431")),
-            ("aim", Some("3.363593727619901")),
+            ("aim", Some("3.3635974394766426")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1729,7 +1729,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("11.54418805933241")),
+            ("pp", Some("11.544191776182647")),
             ("reading", Some("6.228821644146495")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.21810000013820935")),
@@ -1750,7 +1750,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 237,
         performance: &[
             ("accuracy", Some("1.490988032616431")),
-            ("aim", Some("3.363593727619901")),
+            ("aim", Some("3.3635974394766426")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1758,7 +1758,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("1.022752293223195")),
-            ("pp", Some("6.193651014027776")),
+            ("pp", Some("6.193654969667429")),
             ("reading", Some("0.0")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.21810000013820935")),
@@ -1779,7 +1779,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 237,
         performance: &[
             ("accuracy", Some("0.7943475574552405")),
-            ("aim", Some("2.5406856522464913")),
+            ("aim", Some("2.540688187312134")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1787,11 +1787,11 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("11.379878890378555")),
+            ("pp", Some("11.379881362161784")),
             ("reading", Some("7.437257584919095")),
             ("score_based_estimated_miss_count", None),
-            ("speed", Some("0.18555963317368676")),
-            ("speed_deviation", Some("61.77713554511003")),
+            ("speed", Some("0.18555963317368682")),
+            ("speed_deviation", Some("61.77713554511002")),
             ("speed_estimated_slider_breaks", Some("0.0")),
         ],
     },
@@ -1808,15 +1808,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 237,
         performance: &[
             ("accuracy", Some("1.490988032616431")),
-            ("aim", Some("3.363593727619901")),
+            ("aim", Some("3.3635974394766426")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("1.9957805907172996"),
             ),
             ("effective_miss_count", Some("3.0")),
-            ("flashlight", Some("1.3208094490599485")),
-            ("pp", Some("11.782268728133753")),
+            ("flashlight", Some("1.3362387778764575")),
+            ("pp", Some("11.785330378053436")),
             ("reading", Some("6.228821644146495")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.21810000013820935")),
@@ -1837,7 +1837,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1601,
         performance: &[
             ("accuracy", Some("5.124494813265607")),
-            ("aim", Some("6.3988051638628")),
+            ("aim", Some("6.39880999836013")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1845,7 +1845,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("32.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("16.099968736902724")),
+            ("pp", Some("16.099973730557842")),
             ("reading", Some("3.8270298786311425")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.6769970053748052")),
@@ -1866,7 +1866,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1601,
         performance: &[
             ("accuracy", Some("11.865039328537824")),
-            ("aim", Some("8.009519493028566")),
+            ("aim", Some("8.009526176452818")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1874,7 +1874,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("32.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("22.27140346121545")),
+            ("pp", Some("22.271410295998823")),
             ("reading", Some("0.857389385279334")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.9215998499846612")),
@@ -1895,7 +1895,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1601,
         performance: &[
             ("accuracy", Some("16.255524188666865")),
-            ("aim", Some("18.40679991477959")),
+            ("aim", Some("18.406817358821794")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1903,11 +1903,11 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("32.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("42.61681003558333")),
+            ("pp", Some("42.6168282044024")),
             ("reading", Some("4.260441434712679")),
             ("score_based_estimated_miss_count", None),
-            ("speed", Some("3.295582156728115")),
-            ("speed_deviation", Some("39.4851022123997")),
+            ("speed", Some("3.295582156728116")),
+            ("speed_deviation", Some("39.485102212399696")),
             ("speed_estimated_slider_breaks", Some("0.0")),
         ],
     },
@@ -1924,7 +1924,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1601,
         performance: &[
             ("accuracy", Some("5.124494813265607")),
-            ("aim", Some("6.3988051638628")),
+            ("aim", Some("6.39880999836013")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1932,7 +1932,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("32.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("31.210818428260826")),
+            ("pp", Some("31.21082310206526")),
             ("reading", Some("18.303878771217374")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.6769970053748052")),
@@ -1953,7 +1953,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1601,
         performance: &[
             ("accuracy", Some("5.124494813265607")),
-            ("aim", Some("6.3988051638628")),
+            ("aim", Some("6.39880999836013")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1961,7 +1961,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("32.0")),
             ("flashlight", Some("8.836408597425926")),
-            ("pp", Some("24.479203786666655")),
+            ("pp", Some("24.479208575407352")),
             ("reading", Some("3.8270298786311425")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.6769970053748052")),
@@ -1982,7 +1982,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1601,
         performance: &[
             ("accuracy", Some("1.7942311928760175")),
-            ("aim", Some("4.585123836287402")),
+            ("aim", Some("4.585128048509108")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -1990,7 +1990,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("32.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("32.59309433622618")),
+            ("pp", Some("32.593098257919344")),
             ("reading", Some("24.06598322178703")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.48006174268957796")),
@@ -2011,15 +2011,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 1601,
         performance: &[
             ("accuracy", Some("5.124494813265607")),
-            ("aim", Some("6.3988051638628")),
+            ("aim", Some("6.39880999836013")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("1.9962523422860712"),
             ),
             ("effective_miss_count", Some("32.0")),
-            ("flashlight", Some("11.896646758070194")),
-            ("pp", Some("38.065577131509336")),
+            ("flashlight", Some("12.026337607005507")),
+            ("pp", Some("38.2294436415571")),
             ("reading", Some("18.303878771217374")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.6769970053748052")),
@@ -2040,7 +2040,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 727,
         performance: &[
             ("accuracy", Some("2.9676758798869467")),
-            ("aim", Some("189.788078542577")),
+            ("aim", Some("189.78809017437348")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2048,7 +2048,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("221.05413768542428")),
+            ("pp", Some("221.05415066210583")),
             ("reading", Some("1.7800168470208182")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("7.315214416992408")),
@@ -2069,7 +2069,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 727,
         performance: &[
             ("accuracy", Some("5.973995673808079")),
-            ("aim", Some("241.04706991630698")),
+            ("aim", Some("241.04708220988712")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2077,7 +2077,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("283.05909029464453")),
+            ("pp", Some("283.05910399843395")),
             ("reading", Some("3.0546656027268773")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("9.383337914340858")),
@@ -2098,7 +2098,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 727,
         performance: &[
             ("accuracy", Some("10.827696526460977")),
-            ("aim", Some("621.5731256716883")),
+            ("aim", Some("621.573162770701")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2106,7 +2106,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("810.9323138116043")),
+            ("pp", Some("810.9323547332358")),
             ("reading", Some("112.46598270374695")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("16.649895669419163")),
@@ -2127,7 +2127,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 727,
         performance: &[
             ("accuracy", Some("2.9676758798869467")),
-            ("aim", Some("189.788078542577")),
+            ("aim", Some("189.78809017437348")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2135,8 +2135,8 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("236.47443366659152")),
-            ("reading", Some("20.45741067216143")),
+            ("pp", Some("235.7293353849812")),
+            ("reading", Some("19.615604991699687")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("7.315214416992408")),
             ("speed_deviation", Some("74.27836524525007")),
@@ -2156,7 +2156,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 727,
         performance: &[
             ("accuracy", Some("2.9676758798869467")),
-            ("aim", Some("189.788078542577")),
+            ("aim", Some("189.78809017437348")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2164,7 +2164,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("48.72468756645822")),
-            ("pp", Some("263.7970394424577")),
+            ("pp", Some("263.79705219176293")),
             ("reading", Some("1.7800168470208182")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("7.315214416992408")),
@@ -2185,7 +2185,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 727,
         performance: &[
             ("accuracy", Some("1.2817352924702217")),
-            ("aim", Some("125.26667606000869")),
+            ("aim", Some("125.26668257243294")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2193,8 +2193,8 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("14.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("296.60116223542894")),
-            ("reading", Some("152.24236446721588")),
+            ("pp", Some("296.60208504285436")),
+            ("reading", Some("152.24322891368305")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("5.58303351773819")),
             ("speed_deviation", Some("85.3060016446149")),
@@ -2214,16 +2214,16 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 727,
         performance: &[
             ("accuracy", Some("2.9676758798869467")),
-            ("aim", Some("189.788078542577")),
+            ("aim", Some("189.78809017437348")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.0055020632737275"),
             ),
             ("effective_miss_count", Some("14.0")),
-            ("flashlight", Some("62.9666447038831")),
-            ("pp", Some("292.65539889571687")),
-            ("reading", Some("20.45741067216143")),
+            ("flashlight", Some("59.31064446230593")),
+            ("pp", Some("288.38191252957677")),
+            ("reading", Some("19.615604991699687")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("7.315214416992408")),
             ("speed_deviation", Some("74.27836524525007")),
@@ -2243,7 +2243,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 876,
         performance: &[
             ("accuracy", Some("3.3371314071700287")),
-            ("aim", Some("68.74852235949942")),
+            ("aim", Some("68.7485485759005")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2251,7 +2251,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("24.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("85.77728316859914")),
+            ("pp", Some("85.77731221564743")),
             ("reading", Some("1.4058870741848046")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("6.63414400651308")),
@@ -2272,7 +2272,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 876,
         performance: &[
             ("accuracy", Some("6.717717633679819")),
-            ("aim", Some("87.86412348095061")),
+            ("aim", Some("87.86415614793951")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2280,7 +2280,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("24.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("111.17047421117968")),
+            ("pp", Some("111.1705103547577")),
             ("reading", Some("0.6272055001622453")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.85094650062604")),
@@ -2301,7 +2301,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 876,
         performance: &[
             ("accuracy", Some("12.175671336161965")),
-            ("aim", Some("199.14336345871493")),
+            ("aim", Some("199.1435683508224")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2309,7 +2309,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("24.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("268.54014498749183")),
+            ("pp", Some("268.5403702457494")),
             ("reading", Some("24.045019534535008")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("20.632561439347988")),
@@ -2330,7 +2330,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 876,
         performance: &[
             ("accuracy", Some("3.3371314071700287")),
-            ("aim", Some("68.74852235949942")),
+            ("aim", Some("68.7485485759005")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2338,7 +2338,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("24.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("99.58800913059608")),
+            ("pp", Some("99.58803774722892")),
             ("reading", Some("16.985829238411384")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("6.63414400651308")),
@@ -2359,7 +2359,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 876,
         performance: &[
             ("accuracy", Some("3.3371314071700287")),
-            ("aim", Some("68.74852235949942")),
+            ("aim", Some("68.7485485759005")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2367,7 +2367,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("24.0")),
             ("flashlight", Some("60.21899550041883")),
-            ("pp", Some("143.9685712170316")),
+            ("pp", Some("143.96859879818786")),
             ("reading", Some("1.4058870741848046")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("6.63414400651308")),
@@ -2388,7 +2388,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 876,
         performance: &[
             ("accuracy", Some("1.4413026466837684")),
-            ("aim", Some("49.40318065363633")),
+            ("aim", Some("49.40319905824291")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2396,7 +2396,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("24.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("139.0254762180083")),
+            ("pp", Some("139.02549501690754")),
             ("reading", Some("78.1311879442715")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("4.910626323990784")),
@@ -2417,15 +2417,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 876,
         performance: &[
             ("accuracy", Some("3.3371314071700287")),
-            ("aim", Some("68.74852235949942")),
+            ("aim", Some("68.7485485759005")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.0114155251141552"),
             ),
             ("effective_miss_count", Some("24.0")),
-            ("flashlight", Some("80.41081297444842")),
-            ("pp", Some("178.08896204274097")),
+            ("flashlight", Some("78.34850072407406")),
+            ("pp", Some("175.93291189285608")),
             ("reading", Some("16.985829238411384")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("6.63414400651308")),
@@ -2627,8 +2627,8 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
                 Some("2.018018018018018"),
             ),
             ("effective_miss_count", Some("3.0")),
-            ("flashlight", Some("21.60155144960342")),
-            ("pp", Some("143.48438443866394")),
+            ("flashlight", Some("21.201257191346627")),
+            ("pp", Some("143.109463956082")),
             ("reading", Some("16.26699691217854")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("7.626664843625522")),
@@ -2649,7 +2649,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 387,
         performance: &[
             ("accuracy", Some("0.8482114438767591")),
-            ("aim", Some("10.74733847441901")),
+            ("aim", Some("10.747338474419044")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2657,7 +2657,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("12.733563071608891")),
+            ("pp", Some("12.733563071608929")),
             ("reading", Some("0.0")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.04817678718552283")),
@@ -2678,7 +2678,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 387,
         performance: &[
             ("accuracy", Some("1.1221308499860134")),
-            ("aim", Some("41.89360071846195")),
+            ("aim", Some("41.893600718462125")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2686,7 +2686,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("47.74242984166364")),
+            ("pp", Some("47.74242984166384")),
             ("reading", Some("0.0")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.05141373676385704")),
@@ -2707,7 +2707,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 387,
         performance: &[
             ("accuracy", Some("4.19074650660142")),
-            ("aim", Some("24.460596967237485")),
+            ("aim", Some("24.460596967285113")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2715,7 +2715,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("31.05415553718227")),
+            ("pp", Some("31.05415553723495")),
             ("reading", Some("0.0")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.16947692218599442")),
@@ -2736,7 +2736,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 387,
         performance: &[
             ("accuracy", Some("0.8482114438767591")),
-            ("aim", Some("10.74733847441901")),
+            ("aim", Some("10.747338474419044")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2744,7 +2744,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("16.37726765751887")),
+            ("pp", Some("16.377267657518907")),
             ("reading", Some("4.022923610855348")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.04817678718552283")),
@@ -2765,7 +2765,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 387,
         performance: &[
             ("accuracy", Some("0.8482114438767591")),
-            ("aim", Some("10.74733847441901")),
+            ("aim", Some("10.747338474419044")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2773,7 +2773,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("1.0428980999459816")),
-            ("pp", Some("13.567102359566636")),
+            ("pp", Some("13.567102359566675")),
             ("reading", Some("0.0")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.04817678718552283")),
@@ -2794,7 +2794,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 387,
         performance: &[
             ("accuracy", Some("0.5978330344257519")),
-            ("aim", Some("2.6317719119964025")),
+            ("aim", Some("2.6317719119964096")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2802,7 +2802,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("3.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("7.865184468297603")),
+            ("pp", Some("7.865184468297611")),
             ("reading", Some("4.346265182975626")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.04445253165088108")),
@@ -2823,15 +2823,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 387,
         performance: &[
             ("accuracy", Some("0.8482114438767591")),
-            ("aim", Some("10.74733847441901")),
+            ("aim", Some("10.747338474419044")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("1.9922480620155039"),
             ),
             ("effective_miss_count", Some("3.0")),
-            ("flashlight", Some("1.2597040432615014")),
-            ("pp", Some("16.65687533250934")),
+            ("flashlight", Some("1.3158475869752995")),
+            ("pp", Some("16.685000443891926")),
             ("reading", Some("4.022923610855348")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("0.04817678718552283")),
@@ -2852,7 +2852,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 569,
         performance: &[
             ("accuracy", Some("0.31700777876976044")),
-            ("aim", Some("296.23559494060277")),
+            ("aim", Some("296.2357051572348")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2860,7 +2860,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("15.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("352.9411546227328")),
+            ("pp", Some("352.9412773046221")),
             ("reading", Some("22.342145915333553")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("5.14590206697146")),
@@ -2881,7 +2881,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 569,
         performance: &[
             ("accuracy", Some("0.31700777876976044")),
-            ("aim", Some("480.39926550240426")),
+            ("aim", Some("480.39943758088816")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2889,7 +2889,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("15.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("567.8031092965815")),
+            ("pp", Some("567.803300989846")),
             ("reading", Some("33.75388239129326")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("5.1466769277596285")),
@@ -2910,7 +2910,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 569,
         performance: &[
             ("accuracy", Some("2.024269244273046")),
-            ("aim", Some("1047.902372457388")),
+            ("aim", Some("1047.9026628784402")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2918,7 +2918,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("15.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("1422.839435443403")),
+            ("pp", Some("1422.8397545122577")),
             ("reading", Some("266.28462467823164")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("20.604804075836167")),
@@ -2939,7 +2939,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 569,
         performance: &[
             ("accuracy", Some("0.31700777876976044")),
-            ("aim", Some("296.23559494060277")),
+            ("aim", Some("296.2357051572348")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2947,8 +2947,8 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("15.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("371.3810331605817")),
-            ("reading", Some("43.077448317058185")),
+            ("pp", Some("371.37148202898885")),
+            ("reading", Some("43.06685598298328")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("5.14590206697146")),
             ("speed_deviation", Some("65.20621870121131")),
@@ -2968,7 +2968,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 569,
         performance: &[
             ("accuracy", Some("0.31700777876976044")),
-            ("aim", Some("296.23559494060277")),
+            ("aim", Some("296.2357051572348")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -2976,7 +2976,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("15.0")),
             ("flashlight", Some("126.07638916195293")),
-            ("pp", Some("468.34680854683967")),
+            ("pp", Some("468.34692780659964")),
             ("reading", Some("22.342145915333553")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("5.14590206697146")),
@@ -2997,7 +2997,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 569,
         performance: &[
             ("accuracy", Some("0.31700777876976044")),
-            ("aim", Some("192.33971292913378")),
+            ("aim", Some("192.3397910287363")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3005,8 +3005,8 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("15.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("427.23861582317863")),
-            ("reading", Some("210.50771877326997")),
+            ("pp", Some("427.2410069857501")),
+            ("reading", Some("210.50990711206683")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("5.136946253544241")),
             ("speed_deviation", Some("65.22863119548008")),
@@ -3026,16 +3026,16 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 569,
         performance: &[
             ("accuracy", Some("0.31700777876976044")),
-            ("aim", Some("296.23559494060277")),
+            ("aim", Some("296.2357051572348")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.0017574692442883"),
             ),
             ("effective_miss_count", Some("15.0")),
-            ("flashlight", Some("176.63405160279635")),
-            ("pp", Some("536.967676284419")),
-            ("reading", Some("43.077448317058185")),
+            ("flashlight", Some("157.8583206110337")),
+            ("pp", Some("517.9986871732323")),
+            ("reading", Some("43.06685598298328")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("5.14590206697146")),
             ("speed_deviation", Some("65.20621870121131")),
@@ -3055,7 +3055,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 371,
         performance: &[
             ("accuracy", Some("0.4758666749002515")),
-            ("aim", Some("314.5001725209363")),
+            ("aim", Some("314.5003174049439")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3063,7 +3063,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("12.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("372.1968335030155")),
+            ("pp", Some("372.1969948813011")),
             ("reading", Some("17.6733428929063")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.799892164188876")),
@@ -3113,7 +3113,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 371,
         performance: &[
             ("accuracy", Some("3.0386707799832293")),
-            ("aim", Some("937.1842260196702")),
+            ("aim", Some("937.1845745151089")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3121,7 +3121,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("12.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("1170.3210783345764")),
+            ("pp", Some("1170.3214644249013")),
             ("reading", Some("117.75487094156823")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("30.647503153745486")),
@@ -3142,7 +3142,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 371,
         performance: &[
             ("accuracy", Some("0.4758666749002515")),
-            ("aim", Some("314.5001725209363")),
+            ("aim", Some("314.5003174049439")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3150,7 +3150,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("12.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("392.99326318923306")),
+            ("pp", Some("392.993423692492")),
             ("reading", Some("41.450005327780644")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.799892164188876")),
@@ -3171,7 +3171,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 371,
         performance: &[
             ("accuracy", Some("0.4758666749002515")),
-            ("aim", Some("314.5001725209363")),
+            ("aim", Some("314.5003174049439")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3179,7 +3179,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("12.0")),
             ("flashlight", Some("89.13809516184823")),
-            ("pp", Some("450.9794433065987")),
+            ("pp", Some("450.97960161599474")),
             ("reading", Some("17.6733428929063")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.799892164188876")),
@@ -3229,15 +3229,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 371,
         performance: &[
             ("accuracy", Some("0.4758666749002515")),
-            ("aim", Some("314.5001725209363")),
+            ("aim", Some("314.5003174049439")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.026954177897574"),
             ),
             ("effective_miss_count", Some("12.0")),
-            ("flashlight", Some("128.4807392260187")),
-            ("pp", Some("509.70834256385905")),
+            ("flashlight", Some("126.50167581229921")),
+            ("pp", Some("507.75641609946376")),
             ("reading", Some("41.450005327780644")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.799892164188876")),
@@ -3258,7 +3258,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 262,
         performance: &[
             ("accuracy", Some("6.163602691467537")),
-            ("aim", Some("7.802326015648503")),
+            ("aim", Some("7.802326081120772")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3266,7 +3266,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("23.448110917824973")),
+            ("pp", Some("23.448110984261795")),
             ("reading", Some("5.479836738353633")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("4.246407911344956")),
@@ -3287,7 +3287,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 262,
         performance: &[
             ("accuracy", Some("17.603835084834518")),
-            ("aim", Some("18.09367757074544")),
+            ("aim", Some("18.093677741576908")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3295,8 +3295,8 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("56.85027455154771")),
-            ("reading", Some("14.81414094618975")),
+            ("pp", Some("56.8502747241264")),
+            ("reading", Some("14.814140946189754")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("6.738386453439595")),
             ("speed_deviation", Some("34.21453631842022")),
@@ -3316,7 +3316,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 262,
         performance: &[
             ("accuracy", Some("16.998667128824106")),
-            ("aim", Some("23.006201943556214")),
+            ("aim", Some("23.00620240992225")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3324,7 +3324,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("67.23727188686642")),
+            ("pp", Some("67.23727236142543")),
             ("reading", Some("5.35670918199564")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("22.042223676303163")),
@@ -3345,7 +3345,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 262,
         performance: &[
             ("accuracy", Some("6.163602691467537")),
-            ("aim", Some("7.802326015648503")),
+            ("aim", Some("7.802326081120772")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3353,8 +3353,8 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("55.66651820600974")),
-            ("reading", Some("36.03619480531846")),
+            ("pp", Some("55.66910140677251")),
+            ("reading", Some("36.03857653888049")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("4.246407911344956")),
             ("speed_deviation", Some("46.24996016922662")),
@@ -3374,7 +3374,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 262,
         performance: &[
             ("accuracy", Some("6.163602691467537")),
-            ("aim", Some("7.802326015648503")),
+            ("aim", Some("7.802326081120772")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3382,7 +3382,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("2.45923013709482")),
-            ("pp", Some("24.28387746066831")),
+            ("pp", Some("24.283877526872857")),
             ("reading", Some("5.479836738353633")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("4.246407911344956")),
@@ -3403,7 +3403,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 262,
         performance: &[
             ("accuracy", Some("1.7494738279597768")),
-            ("aim", Some("3.1127149319013796")),
+            ("aim", Some("3.112714960819357")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3411,8 +3411,8 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("8.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("37.849070084348256")),
-            ("reading", Some("28.771028241692814")),
+            ("pp", Some("37.84907010986448")),
+            ("reading", Some("28.771028241692832")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("2.265065404691361")),
             ("speed_deviation", Some("59.345786212056844")),
@@ -3432,16 +3432,16 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 262,
         performance: &[
             ("accuracy", Some("6.163602691467537")),
-            ("aim", Some("7.802326015648503")),
+            ("aim", Some("7.802326081120772")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.0229007633587788"),
             ),
             ("effective_miss_count", Some("8.0")),
-            ("flashlight", Some("3.5915332510319518")),
-            ("pp", Some("56.278152575567695")),
-            ("reading", Some("36.03619480531846")),
+            ("flashlight", Some("3.6169489562310786")),
+            ("pp", Some("56.285493092557026")),
+            ("reading", Some("36.03857653888049")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("4.246407911344956")),
             ("speed_deviation", Some("46.24996016922662")),
@@ -3461,7 +3461,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 448,
         performance: &[
             ("accuracy", Some("20.590651600547965")),
-            ("aim", Some("78.78832187199438")),
+            ("aim", Some("78.78840103709764")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3469,7 +3469,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("12.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("123.73640326560535")),
+            ("pp", Some("123.73648898321477")),
             ("reading", Some("0.9389456789225277")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("19.41929313156374")),
@@ -3490,7 +3490,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 448,
         performance: &[
             ("accuracy", Some("33.601912460478815")),
-            ("aim", Some("121.1787599079088")),
+            ("aim", Some("121.17892174959474")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3498,7 +3498,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("12.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("186.69116262656314")),
+            ("pp", Some("186.6913382006837")),
             ("reading", Some("1.3041039193861286")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("24.12026455164124")),
@@ -3519,7 +3519,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 448,
         performance: &[
             ("accuracy", Some("38.2005435803783")),
-            ("aim", Some("234.6144157469724")),
+            ("aim", Some("234.61457533550785")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3527,7 +3527,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("12.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("385.8530196864333")),
+            ("pp", Some("385.85319168894875")),
             ("reading", Some("16.36940944750958")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("87.20490040286")),
@@ -3548,7 +3548,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 448,
         performance: &[
             ("accuracy", Some("20.590651600547965")),
-            ("aim", Some("78.78832187199438")),
+            ("aim", Some("78.78840103709764")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3556,7 +3556,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("12.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("140.25830899363814")),
+            ("pp", Some("140.258393643634")),
             ("reading", Some("20.060429267680707")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("19.41929313156374")),
@@ -3577,7 +3577,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 448,
         performance: &[
             ("accuracy", Some("20.590651600547965")),
-            ("aim", Some("78.78832187199438")),
+            ("aim", Some("78.78840103709764")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3585,7 +3585,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("12.0")),
             ("flashlight", Some("47.64229212472599")),
-            ("pp", Some("167.62459432280704")),
+            ("pp", Some("167.6246774773593")),
             ("reading", Some("0.9389456789225277")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("19.41929313156374")),
@@ -3606,7 +3606,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 448,
         performance: &[
             ("accuracy", Some("3.3393670263161184")),
-            ("aim", Some("47.69813681059405")),
+            ("aim", Some("47.69817516162523")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
@@ -3614,7 +3614,7 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
             ),
             ("effective_miss_count", Some("12.0")),
             ("flashlight", Some("0.0")),
-            ("pp", Some("150.06236133969983")),
+            ("pp", Some("150.06240007793636")),
             ("reading", Some("86.00259641973872")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("8.42061332238997")),
@@ -3635,15 +3635,15 @@ pub const EXT_ACC_REFS: &[ExtAccRef] = &[
         combo: 448,
         performance: &[
             ("accuracy", Some("20.590651600547965")),
-            ("aim", Some("78.78832187199438")),
+            ("aim", Some("78.78840103709764")),
             ("aim_estimated_slider_breaks", Some("0.0")),
             (
                 "combo_based_estimated_miss_count",
                 Some("2.0044642857142856"),
             ),
             ("effective_miss_count", Some("12.0")),
-            ("flashlight", Some("63.80018627457872")),
-            ("pp", Some("199.85116082251116")),
+            ("flashlight", Some("59.76284197275895")),
+            ("pp", Some("195.7803550121175")),
             ("reading", Some("20.060429267680707")),
             ("score_based_estimated_miss_count", None),
             ("speed", Some("19.41929313156374")),

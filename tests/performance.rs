@@ -83,28 +83,28 @@ fn basic_taiko() {
     test_cases! {
         Taiko: TAIKO {
             NM => {
-                pp: 130.3342753050141,
-                pp_acc: 96.78235028730231,
-                pp_difficulty: 33.551925017711795,
-                estimated_unstable_rate: Some(146.32383579722838),
+                pp: 130.26636361095524,
+                pp_acc: 96.78147528038076,
+                pp_difficulty: 33.48488833057447,
+                estimated_unstable_rate: Some(146.3238357972284),
             };
             HD => {
-                pp: 138.26399007691603,
-                pp_acc: 104.04102655884999,
-                pp_difficulty: 34.22296351806603,
-                estimated_unstable_rate: Some(146.32383579722838),
+                pp: 138.19467202359527,
+                pp_acc: 104.04008592640932,
+                pp_difficulty: 34.15458609718596,
+                estimated_unstable_rate: Some(146.3238357972284),
             };
             HR => {
-                pp: 166.77434181278937,
-                pp_acc: 130.20134262470424,
-                pp_difficulty: 36.57299918808513,
-                estimated_unstable_rate: Some(120.87621218031911),
+                pp: 166.70246243922367,
+                pp_acc: 130.199707606265,
+                pp_difficulty: 36.50275483295865,
+                estimated_unstable_rate: Some(120.87621218031913),
             };
             DT => {
-                pp: 266.1232222806763,
-                pp_acc: 173.19552687459048,
-                pp_difficulty: 92.92769540608585,
-                estimated_unstable_rate: Some(97.54922386481893),
+                pp: 265.5965861527287,
+                pp_acc: 173.17170928637316,
+                pp_difficulty: 92.42487686635559,
+                estimated_unstable_rate: Some(97.54922386481894),
             };
         }
     };
@@ -112,32 +112,31 @@ fn basic_taiko() {
 
 #[test]
 fn convert_taiko() {
-    #[cfg(target_os = "windows")]
     test_cases! {
         Taiko: OSU {
             NM => {
-                pp: 388.8389762212271,
-                pp_acc: 220.27109512284244,
-                pp_difficulty: 168.56788109838465,
-                estimated_unstable_rate: Some(81.74165086164194),
+                pp: 372.4458760719575,
+                pp_acc: 219.22939331130095,
+                pp_difficulty: 153.2164827606566,
+                estimated_unstable_rate: Some(81.74165086164196),
             };
             HD => {
-                pp: 389.68181562671896,
-                pp_acc: 220.27109512284244,
-                pp_difficulty: 169.41072050387652,
-                estimated_unstable_rate: Some(81.74165086164194),
+                pp: 373.2119584857609,
+                pp_acc: 219.22939331130095,
+                pp_difficulty: 153.9825651744599,
+                estimated_unstable_rate: Some(81.74165086164196),
             };
             HR => {
-                pp: 466.289743228387,
-                pp_acc: 259.1975812188925,
-                pp_difficulty: 207.0921620094945,
-                estimated_unstable_rate: Some(70.8427640800897),
+                pp: 452.2496503558973,
+                pp_acc: 257.68276454682626,
+                pp_difficulty: 194.56688580907107,
+                estimated_unstable_rate: Some(70.84276408008971),
             };
             DT => {
-                pp: 805.083671145498,
-                pp_acc: 392.44103449845574,
-                pp_difficulty: 412.64263664704225,
-                estimated_unstable_rate: Some(54.494433907761305),
+                pp: 769.13039895928,
+                pp_acc: 383.9741667379375,
+                pp_difficulty: 385.1562322213426,
+                estimated_unstable_rate: Some(54.49443390776131),
             };
         }
     }
@@ -239,8 +238,12 @@ impl AssertEq for ManiaPerformanceAttributes {
 
 /// Bit-exact performance-attribute parity across 18 diverse osu!standard maps
 /// (lazer, full-combo SS, 0 misses, 100% acc) x 7 mod combos, against C# refs.
-/// Regenerate refs: `python scripts/gen_ext_refs.py scripts/manifest.txt tests/data/ext_refs.rs`.
+/// Regenerate refs on Linux x86_64 with `.github/workflows/references.yml`.
 #[test]
+#[cfg_attr(
+    not(all(target_os = "linux", target_arch = "x86_64")),
+    ignore = "its references come from osu!'s server image, Ubuntu 24.04 on x86_64, and other platforms round some last bits differently"
+)]
 fn ext_osu() {
     for ext in EXT_REFS {
         let map = Beatmap::from_path(ext.path).unwrap();
@@ -274,8 +277,12 @@ fn ext_osu() {
 /// (`effective_miss_count`, `combo_based_estimated_miss_count`, the aim/speed
 /// miss penalties, `speed_deviation`, the accuracy pp-component and the
 /// flashlight combo scaling) all run and are compared bit-exactly.
-/// Regenerate refs: `python scripts/gen_ext_acc_refs.py scripts/manifest.txt tests/data/ext_acc_refs.rs`.
+/// Regenerate refs on Linux x86_64 with `.github/workflows/references.yml`.
 #[test]
+#[cfg_attr(
+    not(all(target_os = "linux", target_arch = "x86_64")),
+    ignore = "its references come from osu!'s server image, Ubuntu 24.04 on x86_64, and other platforms round some last bits differently"
+)]
 fn ext_acc_osu() {
     for ext in EXT_ACC_REFS {
         let map = Beatmap::from_path(ext.path).unwrap();
@@ -311,8 +318,12 @@ fn ext_acc_osu() {
 
 /// Bit-exact performance-attribute parity for mania (lazer, full-combo SS, 0
 /// misses, 100% acc) across 14 diverse mania maps x 7 mod combos, against C# refs.
-/// Regenerate refs: `python scripts/gen_ext_refs.py mania scripts/manifest_mania.txt tests/data/ext_refs_mania.rs`.
+/// Regenerate refs on Linux x86_64 with `.github/workflows/references.yml`.
 #[test]
+#[cfg_attr(
+    not(all(target_os = "linux", target_arch = "x86_64")),
+    ignore = "its references come from osu!'s server image, Ubuntu 24.04 on x86_64, and other platforms round some last bits differently"
+)]
 fn ext_mania() {
     for ext in MANIA_EXT_REFS {
         let map = Beatmap::from_path(ext.path).unwrap();
@@ -345,8 +356,12 @@ fn ext_mania() {
 
 /// Bit-exact performance-attribute parity (full-combo SS, 0 misses, 100% acc)
 /// across 13 diverse catch maps x 7 mod combos, against C# refs.
-/// Regenerate refs: `python scripts/gen_ext_refs.py catch scripts/manifest_catch.txt tests/data/ext_refs_catch.rs`.
+/// Regenerate refs on Linux x86_64 with `.github/workflows/references.yml`.
 #[test]
+#[cfg_attr(
+    not(all(target_os = "linux", target_arch = "x86_64")),
+    ignore = "its references come from osu!'s server image, Ubuntu 24.04 on x86_64, and other platforms round some last bits differently"
+)]
 fn ext_catch() {
     for ext in CATCH_EXT_REFS {
         let map = Beatmap::from_path(ext.path).unwrap();

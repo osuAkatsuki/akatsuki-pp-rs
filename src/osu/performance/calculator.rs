@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use std::{cmp, f64::consts::PI};
 
 use crate::{
@@ -102,7 +103,7 @@ impl OsuPerformanceCalculator<'_> {
         }
 
         if self.mods.so() && total_hits > 0.0 {
-            multiplier *= 1.0 - (f64::from(self.attrs.n_spinners) / total_hits).powf(0.85);
+            multiplier *= 1.0 - powf(f64::from(self.attrs.n_spinners) / total_hits, 0.85);
         }
 
         if self.mods.rx() {
@@ -139,7 +140,8 @@ impl OsuPerformanceCalculator<'_> {
         );
         let acc_value = self.compute_accuracy_value();
 
-        let reading_value = self.compute_reading_value(effective_miss_count);
+        let reading_value =
+            self.compute_reading_value(effective_miss_count, aim_estimated_slider_breaks);
         let flashlight_value = self.compute_flashlight_value(effective_miss_count);
         let cognition_value = sum_cognition_difficulty(reading_value, flashlight_value);
 
@@ -281,7 +283,7 @@ impl OsuPerformanceCalculator<'_> {
 
         // * An effective hit window is created based on the speed SR. The higher the speed difficulty, the shorter the hit window.
         // * For example, a speed SR of 4.0 leads to an effective hit window of 20ms, which is OD 10.
-        let effective_hit_window = 20.0 * (4.0 / self.attrs.speed).powf(0.35);
+        let effective_hit_window = 20.0 * powf(4.0 / self.attrs.speed, 0.35);
 
         // * Find the proportion of 300s on speed notes assuming the hit window was the effective hit window.
         let effective_acc = diff_utils::erf(effective_hit_window / speed_deviation);
@@ -329,15 +331,14 @@ impl OsuPerformanceCalculator<'_> {
 
         // * Lots of arbitrary values from testing.
         // * Considering to use derivation from perfect accuracy in a probabilistic manner - assume normal distribution.
-        let mut acc_value = f64::powf(1.52163_f64, self.attrs.od())
-            * diff_utils::pow(better_acc_percentage, 24)
-            * 2.83;
+        let mut acc_value =
+            powf(1.52163_f64, self.attrs.od()) * diff_utils::pow(better_acc_percentage, 24) * 2.83;
 
         // * Bonus for many hitcircles - it's harder to keep good accuracy up for longer.
         acc_value *= if amount_hit_objects_with_acc < 1000 {
-            (f64::from(amount_hit_objects_with_acc) / 1000.0).powf(0.3)
+            powf(f64::from(amount_hit_objects_with_acc) / 1000.0, 0.3)
         } else {
-            (f64::from(amount_hit_objects_with_acc) / 1000.0).powf(0.1)
+            powf(f64::from(amount_hit_objects_with_acc) / 1000.0, 0.1)
         };
 
         // * Increasing the accuracy value by object count for Blinds isn't
@@ -364,8 +365,10 @@ impl OsuPerformanceCalculator<'_> {
         // * Penalize misses by assessing # of misses relative to the total # of objects. Default a 3% reduction for any # of misses.
         if effective_miss_count > 0.0 {
             flashlight_value *= 0.97
-                * (1.0 - (effective_miss_count / total_hits).powf(0.775))
-                    .powf(effective_miss_count.powf(0.875));
+                * powf(
+                    1.0 - powf(effective_miss_count / total_hits, 0.775),
+                    powf(effective_miss_count, 0.875),
+                );
         }
 
         flashlight_value *= self.get_combo_scaling_factor();
@@ -376,12 +379,16 @@ impl OsuPerformanceCalculator<'_> {
         flashlight_value
     }
 
-    fn compute_reading_value(&self, effective_miss_count: f64) -> f64 {
+    fn compute_reading_value(
+        &self,
+        effective_miss_count: f64,
+        aim_estimated_slider_breaks: f64,
+    ) -> f64 {
         let mut reading_value = Reading::difficulty_to_performance(self.attrs.reading);
 
         if effective_miss_count > 0.0 {
             reading_value *= Self::calculate_miss_penalty(
-                effective_miss_count,
+                effective_miss_count + aim_estimated_slider_breaks,
                 self.attrs.reading_difficult_note_count,
             );
         }
@@ -592,7 +599,7 @@ impl OsuPerformanceCalculator<'_> {
 
         // * Decides a point where the PP value achieved compared to the speed deviation is assumed to be tapped improperly. Any PP above this point is considered "excess" speed difficulty.
         // * This is used to cause PP above the cutoff to scale logarithmically towards the original speed value thus nerfing the value.
-        let excess_speed_difficulty_cutoff = 100.0 + 220.0 * f64::powf(22.0 / speed_deviation, 6.5);
+        let excess_speed_difficulty_cutoff = 100.0 + 220.0 * powf(22.0 / speed_deviation, 6.5);
 
         if speed_value <= excess_speed_difficulty_cutoff {
             return 1.0;
@@ -631,7 +638,7 @@ impl OsuPerformanceCalculator<'_> {
         // * Starting from AR0 - cap values so they won't grow to infinity
         if self.attrs.ar < 0.0 {
             traceable_bonus +=
-                0.025 * (1.0 - f64::powf(1.5, self.attrs.ar)) * low_ar_slider_visibility_factor;
+                0.025 * (1.0 - powf(1.5, self.attrs.ar)) * low_ar_slider_visibility_factor;
         }
 
         traceable_bonus
@@ -648,8 +655,9 @@ impl OsuPerformanceCalculator<'_> {
         if self.attrs.max_combo == 0 {
             1.0
         } else {
-            (f64::from(self.state.max_combo).powf(0.8) / f64::from(self.attrs.max_combo).powf(0.8))
-                .min(1.0)
+            (powf(f64::from(self.state.max_combo), 0.8)
+                / powf(f64::from(self.attrs.max_combo), 0.8))
+            .min(1.0)
         }
     }
 

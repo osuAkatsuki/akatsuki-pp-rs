@@ -36,7 +36,26 @@ impl<T> IEnumerable<T> for Vec<T> {
     where
         T: Ord,
     {
-        let index = self.binary_search(&item).unwrap_or_else(|i| i);
+        // * .NET's `List<T>.BinarySearch`, which returns the first equal element its halving
+        // * meets. `slice::binary_search` may return another one, which would put equal items
+        // * in a different order than osu! does.
+        let mut lo = 0_isize;
+        let mut hi = self.len() as isize - 1;
+
+        let index = loop {
+            if lo > hi {
+                break lo as usize;
+            }
+
+            let i = lo + ((hi - lo) >> 1);
+
+            match self[i as usize].cmp(&item) {
+                std::cmp::Ordering::Equal => break i as usize,
+                std::cmp::Ordering::Less => lo = i + 1,
+                std::cmp::Ordering::Greater => hi = i - 1,
+            }
+        };
+
         self.insert(index, item);
         index
     }

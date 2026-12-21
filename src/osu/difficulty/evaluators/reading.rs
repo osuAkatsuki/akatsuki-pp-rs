@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use core::f64;
 
 use crate::{
@@ -12,7 +13,6 @@ pub struct ReadingEvaluator {
     // Maps from OsuHitObject.TimePreempt
     time_preempt: f64,
     // Maps from OsuHitObject.TimeFadeIn
-    time_fade_in: f64,
 }
 
 impl ReadingEvaluator {
@@ -31,11 +31,10 @@ impl ReadingEvaluator {
     const MINIMUM_ANGLE_RELEVANCY_TIME: f64 = 2000.0; // * 2 seconds
     const MAXIMUM_ANGLE_RELEVANCY_TIME: f64 = 200.0;
 
-    pub const fn new(preempt: f64, time_preempt: f64, time_fade_in: f64) -> Self {
+    pub const fn new(preempt: f64, time_preempt: f64) -> Self {
         Self {
             preempt,
             time_preempt,
-            time_fade_in,
         }
     }
 
@@ -122,18 +121,19 @@ impl ReadingEvaluator {
         }
 
         // * Value higher note densities exponentially
-        let mut note_density_difficulty =
-            (past_obj_difficulty_influence + fut_obj_difficulty_influence).powf(1.7)
-                * 0.4
-                * constant_angle_nerf_factor
-                * velocity;
+        let mut note_density_difficulty = powf(
+            past_obj_difficulty_influence + fut_obj_difficulty_influence,
+            1.7,
+        ) * 0.4
+            * constant_angle_nerf_factor
+            * velocity;
 
         // * Award only denser than average maps.
         note_density_difficulty =
             (note_density_difficulty - Self::DESNITY_DIFFICULTY_BASE).max(0.0);
 
         // Apply a soft cap to general density reading to account for partial memorization
-        note_density_difficulty.powf(0.45) * Self::DENSITY_MULTIPLIER
+        powf(note_density_difficulty, 0.45) * Self::DENSITY_MULTIPLIER
     }
 
     fn calc_preempt_difficulty(
@@ -143,7 +143,7 @@ impl ReadingEvaluator {
     ) -> f64 {
         // * Arbitrary curve for the base value preempt difficulty should have as approach rate increases.
         // * https://www.desmos.com/calculator/c175335a71
-        let preempt_difficulty = f64::powf(
+        let preempt_difficulty = powf(
             (Self::PREEMPT_STARTING_POINT - preempt
                 + f64::abs(preempt - Self::PREEMPT_STARTING_POINT))
                 / 2.0,
@@ -163,35 +163,32 @@ impl ReadingEvaluator {
         constant_angle_nerf_factor: f64,
     ) -> f64 {
         // * Higher preempt means that time spent invisible is higher too, we want to reward that
-        let preempt_factor = self.preempt.powf(2.2) * 0.01;
+        let preempt_factor = powf(self.preempt, 2.2) * 0.01;
 
         // * Account for both past and current densities
-        let density_factor =
-            (curr_visible_obj_density + past_obj_difficulty_influence).powf(3.3) * 3.0;
+        let density_factor = powf(
+            curr_visible_obj_density + past_obj_difficulty_influence,
+            3.3,
+        ) * 3.0;
 
         let mut hidden_difficulty =
             (preempt_factor + density_factor) * constant_angle_nerf_factor * velocity * 0.01;
 
         // * Apply a soft cap to general HD reading to account for partial memorization
-        hidden_difficulty = hidden_difficulty.powf(0.4) * Self::HIDDEN_MULTIPLIER;
+        hidden_difficulty = powf(hidden_difficulty, 0.4) * Self::HIDDEN_MULTIPLIER;
 
         // * Buff perfect stacks only if current note is completely invisible at the time you click the previous note.
         if let Some(prev_obj) = curr_obj.previous(0, diff_objects)
             && FloatExt::eq(curr_obj.lazy_jump_dist, 0.0)
             && FloatExt::eq(
-                curr_obj.opacity_at(
-                    prev_obj.base.start_time,
-                    true,
-                    self.time_preempt,
-                    self.time_fade_in,
-                ),
+                curr_obj.opacity_at(prev_obj.base.start_time, true, self.time_preempt),
                 0.0,
             )
             && prev_obj.start_time > curr_obj.start_time - self.preempt
         {
             // * Perfect stacks are harder the less time between notes
             hidden_difficulty +=
-                Self::HIDDEN_MULTIPLIER * 2500.0 / curr_obj.adjusted_delta_time.powf(1.5);
+                Self::HIDDEN_MULTIPLIER * 2500.0 / powf(curr_obj.adjusted_delta_time, 1.5);
         }
 
         hidden_difficulty
@@ -211,12 +208,8 @@ impl ReadingEvaluator {
                 break;
             }
 
-            let mut loop_difficulty = curr_obj.opacity_at(
-                loop_obj.base.start_time,
-                false,
-                self.time_preempt,
-                self.time_fade_in,
-            );
+            let mut loop_difficulty =
+                curr_obj.opacity_at(loop_obj.base.start_time, false, self.time_preempt);
 
             // * When aiming an object small distances mean previous objects may be cheesed, so it doesn't matter whether they were arranged confusingly.
             loop_difficulty *= diff_utils::smootherstep(
@@ -253,12 +246,9 @@ impl ReadingEvaluator {
             let delta_time = hit_obj.start_time - curr_obj.start_time;
             let time_nerf_factor = Self::get_time_nerf_factor(delta_time);
 
-            visible_object_count += hit_obj.opacity_at(
-                curr_obj.base.start_time,
-                false,
-                self.time_preempt,
-                self.time_fade_in,
-            ) * time_nerf_factor;
+            visible_object_count +=
+                hit_obj.opacity_at(curr_obj.base.start_time, false, self.time_preempt)
+                    * time_nerf_factor;
 
             forwards_idx += 1;
         }
@@ -362,6 +352,6 @@ impl ReadingEvaluator {
     }
 
     fn high_bpm_bonus(ms: f64) -> f64 {
-        1.0 / (1.0 - f64::powf(0.8, ms / 1000.0))
+        1.0 / (1.0 - powf(0.8, ms / 1000.0))
     }
 }

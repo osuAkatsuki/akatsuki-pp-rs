@@ -5,7 +5,7 @@ use crate::{
         evaluators::{RhythmEvaluator, SpeedEvaluator},
         object::OsuDifficultyObject,
     },
-    util::float_ext::FloatExt,
+    util::difficulty as diff_utils,
 };
 
 define_skill! {
@@ -78,18 +78,18 @@ impl Speed {
             .copied()
             .fold(0.0, f64::max);
 
-        if FloatExt::eq(max_strain, 0.0) {
+        if max_strain == 0.0 {
             return 0.0;
         }
 
         self.skill_object_difficulties
             .iter()
-            .map(|strain| 1.0 / (1.0 + f64::exp(-((strain / max_strain) * 12.0 - 6.0))))
+            .map(|strain| diff_utils::logistic(strain / max_strain, 0.5, 12.0, None))
             .sum()
     }
 
     pub fn count_top_weighted_sliders(&self, difficulty_value: f64, object_weight_sum: f64) -> f64 {
-        if self.slider_strains.is_empty() || FloatExt::eq(object_weight_sum, 0.0) {
+        if self.slider_strains.is_empty() || object_weight_sum == 0.0 {
             return 0.0;
         }
 

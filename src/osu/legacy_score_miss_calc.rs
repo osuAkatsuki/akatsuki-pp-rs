@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use std::cmp;
 
 use crate::{
@@ -151,7 +152,7 @@ impl<'a> OsuLegacyScoreMissCalculator<'a> {
                     * f64::min(f64::from(attrs.n_sliders), f64::from(attrs.n_sliders)));
 
         if f64::from(state.max_combo) < full_combo_threshold {
-            miss_count = f64::powf(
+            miss_count = powf(
                 full_combo_threshold / f64::max(f64::from(state.max_combo), 1.0),
                 2.5,
             );

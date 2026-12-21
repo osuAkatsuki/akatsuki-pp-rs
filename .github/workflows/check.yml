@@ -27,5 +27,6 @@ jobs:
 
       - name: Check if README is up to date
         run: |
-          cargo install cargo-rdme
+          # 2.x needs a nightly toolchain to resolve intralinks.
+          cargo install cargo-rdme --version 1.5.1 --locked
           cargo rdme --check --no-fail-on-warnings

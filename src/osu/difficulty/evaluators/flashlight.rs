@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use std::cmp;
 
 use crate::{
@@ -10,7 +11,6 @@ use crate::{
 pub struct FlashlightEvaluator {
     scaling_factor: f64,
     time_preempt: f64,
-    time_fade_in: f64,
 }
 
 impl FlashlightEvaluator {
@@ -22,11 +22,10 @@ impl FlashlightEvaluator {
 
     const MIN_ANGLE_MULTIPLIER: f64 = 0.2;
 
-    pub const fn new(scaling_factor: f64, time_preempt: f64, time_fade_in: f64) -> Self {
+    pub const fn new(scaling_factor: f64, time_preempt: f64) -> Self {
         Self {
             scaling_factor,
             time_preempt,
-            time_fade_in,
         }
     }
 
@@ -82,7 +81,6 @@ impl FlashlightEvaluator {
                                 curr_hit_obj.start_time,
                                 mods.hd_full_fade(),
                                 self.time_preempt,
-                                self.time_fade_in,
                             ));
 
                 flashlight_difficulty +=
@@ -120,7 +118,7 @@ impl FlashlightEvaluator {
             let pixel_travel_dist = osu_curr.lazy_travel_dist / self.scaling_factor;
 
             // * Reward sliders based on velocity.
-            slider_bonus = f64::powf(
+            slider_bonus = powf(
                 f64::max(
                     0.0,
                     pixel_travel_dist / osu_curr.travel_time - Self::MIN_VELOCITY,

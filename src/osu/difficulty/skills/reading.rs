@@ -3,7 +3,7 @@ use std::cmp;
 use crate::{
     GameMods,
     any::difficulty::skills::{count_top_weighted_object_difficulties, strain_decay_base},
-    osu::difficulty::{evaluators::ReadingEvaluator, object::OsuDifficultyObject},
+    osu::difficulty::{evaluators::ReadingEvaluator, object::OsuDifficultyObject, powf},
     util::difficulty::lerp,
 };
 
@@ -17,13 +17,13 @@ define_skill! {
         overall_difficulty: f64,
     }
 
-    pub fn new(mods: &GameMods, preempt: f64, time_preempt: f64, time_fade_in: f64, overall_difficulty: f64) -> Self {
+    pub fn new(mods: &GameMods, preempt: f64, time_preempt: f64, overall_difficulty: f64) -> Self {
         Self {
             current_strain: 0.0,
             reduced_note_count: 0,
             reduced_duration: None,
             mods: mods.clone(),
-            evaluator: ReadingEvaluator::new(preempt, time_preempt, time_fade_in),
+            evaluator: ReadingEvaluator::new(preempt, time_preempt),
             overall_difficulty: overall_difficulty,
         }
     }
@@ -74,7 +74,7 @@ impl Reading {
                 .evaluate_diff_of(curr, objects, self.mods.hd_full_fade());
 
         if self.mods.td() {
-            difficulty = f64::powf(difficulty, 0.89);
+            difficulty = powf(difficulty, 0.89);
         }
 
         if let Some(magnetised_strength) = self.mods.attraction_strength() {
@@ -89,7 +89,7 @@ impl Reading {
             difficulty *= 0.1;
         }
 
-        difficulty *= 0.825 + f64::powf(f64::max(0.0, self.overall_difficulty), 2.2) / 1125.0;
+        difficulty *= 0.825 + powf(f64::max(0.0, self.overall_difficulty), 2.2) / 1125.0;
 
         difficulty
     }

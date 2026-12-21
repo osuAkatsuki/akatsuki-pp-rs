@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use crate::{
     GameMods,
     any::difficulty::{
@@ -17,7 +18,7 @@ define_skill! {
         evaluator: FlashlightEvaluator,
     }
 
-    pub fn new(mods: &GameMods, total_objects: i32, overall_difficulty: f64, radius: f64, time_preempt: f64, time_fade_in: f64) -> Self {
+    pub fn new(mods: &GameMods, total_objects: i32, overall_difficulty: f64, radius: f64, time_preempt: f64) -> Self {
         let scaling_factor = 52.0 / radius;
 
         Self {
@@ -25,7 +26,7 @@ define_skill! {
             total_objects: total_objects,
             mods: mods.clone(),
             overall_difficulty: overall_difficulty,
-            evaluator: FlashlightEvaluator::new(scaling_factor, time_preempt, time_fade_in),
+            evaluator: FlashlightEvaluator::new(scaling_factor, time_preempt),
         }
     }
 }
@@ -74,7 +75,7 @@ impl Flashlight {
         let mut difficulty = self.evaluator.evaluate_diff_of(curr, objects, &self.mods);
 
         if self.mods.td() {
-            difficulty = f64::powf(difficulty, 0.9);
+            difficulty = powf(difficulty, 0.9);
         }
 
         if let Some(attraction_strength) = self.mods.attraction_strength() {
