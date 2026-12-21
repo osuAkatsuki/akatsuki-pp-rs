@@ -1,4 +1,4 @@
-use crate::util::difficulty::powf;
+use crate::util::difficulty::{cbrt, powf};
 use std::{cmp, pin::Pin};
 
 use rosu_map::section::general::GameMode;
@@ -365,5 +365,5 @@ fn calculate_difficulty_rating(difficulty_value: f64) -> f64 {
 }
 
 fn calculate_star_rating(base_performance: f64) -> f64 {
-    f64::cbrt(base_performance * PERFORMANCE_BASE_MULTIPLIER)
+    cbrt(base_performance * PERFORMANCE_BASE_MULTIPLIER)
 }
