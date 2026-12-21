@@ -365,7 +365,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "1.5465277459327718"),
             ("speed_note_count", "72.38837953040333"),
             ("speed_top_weighted_slider_factor", "0.02579143079725967"),
-            ("star_rating", "4.709390587265312"),
+            ("star_rating", "4.709390587265311"),
         ],
         performance: &[
             ("accuracy", Some("227.92552795465323")),
@@ -402,7 +402,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "1.0758248210321903"),
             ("speed_note_count", "54.063861247768074"),
             ("speed_top_weighted_slider_factor", "0.02233635698227476"),
-            ("star_rating", "3.075760482939362"),
+            ("star_rating", "3.0757604829393626"),
         ],
         performance: &[
             ("accuracy", Some("144.64102324706613")),
@@ -515,7 +515,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "1.0758248210321903"),
             ("speed_note_count", "54.063861247768074"),
             ("speed_top_weighted_slider_factor", "0.02233635698227476"),
-            ("star_rating", "3.577872183122759"),
+            ("star_rating", "3.5778721831227585"),
         ],
         performance: &[
             ("accuracy", Some("144.64102324706613")),
@@ -552,7 +552,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "0.8566760242167243"),
             ("speed_note_count", "118.77208646922286"),
             ("speed_top_weighted_slider_factor", "0.20840302898365606"),
-            ("star_rating", "2.7547751061899945"),
+            ("star_rating", "2.754775106189994"),
         ],
         performance: &[
             ("accuracy", Some("4.26504806683037")),
@@ -962,7 +962,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "0.9177053628802324"),
             ("speed_note_count", "37.485115165955165"),
             ("speed_top_weighted_slider_factor", "0.2809186351368141"),
-            ("star_rating", "2.450885490862418"),
+            ("star_rating", "2.4508854908624174"),
         ],
         performance: &[
             ("accuracy", Some("8.587170018365505")),
@@ -999,7 +999,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "0.9177053628802324"),
             ("speed_note_count", "37.485115165955165"),
             ("speed_top_weighted_slider_factor", "0.2809186351368141"),
-            ("star_rating", "3.1706206190360766"),
+            ("star_rating", "3.170620619036076"),
         ],
         performance: &[
             ("accuracy", Some("3.7087873879948496")),
@@ -1074,7 +1074,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.0164078638656884"),
             ("speed_note_count", "86.1770794531462"),
             ("speed_top_weighted_slider_factor", "0.1699562383694435"),
-            ("star_rating", "4.678227007364204"),
+            ("star_rating", "4.678227007364202"),
         ],
         performance: &[
             ("accuracy", Some("67.8292047216288")),
@@ -1111,7 +1111,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.0164078638656884"),
             ("speed_note_count", "86.1770794531462"),
             ("speed_top_weighted_slider_factor", "0.1699562383694435"),
-            ("star_rating", "5.189957044384937"),
+            ("star_rating", "5.189957044384938"),
         ],
         performance: &[
             ("accuracy", Some("157.04888207950182")),
@@ -1223,7 +1223,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.0164078638656884"),
             ("speed_note_count", "86.1770794531462"),
             ("speed_top_weighted_slider_factor", "0.1699562383694435"),
-            ("star_rating", "5.319089844513293"),
+            ("star_rating", "5.319089844513292"),
         ],
         performance: &[
             ("accuracy", Some("67.8292047216288")),
@@ -1446,7 +1446,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "1.996527756562279"),
             ("speed_note_count", "128.17798396273588"),
             ("speed_top_weighted_slider_factor", "0.287850524155369"),
-            ("star_rating", "6.009993748060354"),
+            ("star_rating", "6.009993748060356"),
         ],
         performance: &[
             ("accuracy", Some("13.781727867239265")),
@@ -1596,7 +1596,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.3103419081872993"),
             ("speed_note_count", "180.9725857541275"),
             ("speed_top_weighted_slider_factor", "0.505244069665726"),
-            ("star_rating", "5.196495108647508"),
+            ("star_rating", "5.196495108647509"),
         ],
         performance: &[
             ("accuracy", Some("65.47458740742799")),
@@ -1670,7 +1670,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "3.395779387820401"),
             ("speed_note_count", "230.10185690677787"),
             ("speed_top_weighted_slider_factor", "0.5648965832576281"),
-            ("star_rating", "7.55069841511118"),
+            ("star_rating", "7.550698415111179"),
         ],
         performance: &[
             ("accuracy", Some("146.38563896186594")),
@@ -1745,7 +1745,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.3103419081872993"),
             ("speed_note_count", "180.9725857541275"),
             ("speed_top_weighted_slider_factor", "0.505244069665726"),
-            ("star_rating", "6.322591793602645"),
+            ("star_rating", "6.322591793602644"),
         ],
         performance: &[
             ("accuracy", Some("65.47458740742799")),
@@ -1857,7 +1857,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.7288198363708465"),
             ("speed_note_count", "450.1256709350906"),
             ("speed_top_weighted_slider_factor", "0.5145726480939404"),
-            ("star_rating", "6.494861571469039"),
+            ("star_rating", "6.4948615714690385"),
         ],
         performance: &[
             ("accuracy", Some("131.9046505226829")),
@@ -2118,7 +2118,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "0.5229974778191253"),
             ("speed_note_count", "58.67798682922253"),
             ("speed_top_weighted_slider_factor", "34.416175173871615"),
-            ("star_rating", "1.8369914001049181"),
+            ("star_rating", "1.836991400104918"),
         ],
         performance: &[
             ("accuracy", Some("5.970589244463919")),
@@ -2304,7 +2304,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "0.5229974778191253"),
             ("speed_note_count", "58.67798682922253"),
             ("speed_top_weighted_slider_factor", "34.416175173871615"),
-            ("star_rating", "2.5371856741005603"),
+            ("star_rating", "2.53718567410056"),
         ],
         performance: &[
             ("accuracy", Some("3.1809262577284203")),
@@ -2342,7 +2342,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "0.5229974778191253"),
             ("speed_note_count", "58.67798682922253"),
             ("speed_top_weighted_slider_factor", "34.416175173871615"),
-            ("star_rating", "2.5348206321092097"),
+            ("star_rating", "2.53482063210921"),
         ],
         performance: &[
             ("accuracy", Some("5.970589244463919")),
@@ -2528,7 +2528,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "1.214794711610626"),
             ("speed_note_count", "159.27869093918156"),
             ("speed_top_weighted_slider_factor", "1.1036926647356466"),
-            ("star_rating", "4.361451566811457"),
+            ("star_rating", "4.361451566811456"),
         ],
         performance: &[
             ("accuracy", Some("24.221595547583462")),
@@ -2565,7 +2565,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "1.2109542812578096"),
             ("speed_note_count", "158.1668323178054"),
             ("speed_top_weighted_slider_factor", "1.112162652737346"),
-            ("star_rating", "4.676893390925219"),
+            ("star_rating", "4.67689339092522"),
         ],
         performance: &[
             ("accuracy", Some("8.48066860370312")),
@@ -2789,7 +2789,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "6.970149098217378"),
             ("speed_note_count", "32.38729314504667"),
             ("speed_top_weighted_slider_factor", "0.044410074600651314"),
-            ("star_rating", "12.610742579887397"),
+            ("star_rating", "12.610742579887399"),
         ],
         performance: &[
             ("accuracy", Some("13.730249547384023")),
@@ -2864,7 +2864,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "6.970149098217378"),
             ("speed_note_count", "32.38729314504667"),
             ("speed_top_weighted_slider_factor", "0.044410074600651314"),
-            ("star_rating", "12.727868768813124"),
+            ("star_rating", "12.727868768813126"),
         ],
         performance: &[
             ("accuracy", Some("13.730249547384023")),
@@ -2975,7 +2975,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "4.2592494554575495"),
             ("speed_note_count", "196.19591769700162"),
             ("speed_top_weighted_slider_factor", "0.12198329480151344"),
-            ("star_rating", "9.453156484134182"),
+            ("star_rating", "9.453156484134183"),
         ],
         performance: &[
             ("accuracy", Some("56.543054017643115")),
@@ -3087,7 +3087,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.7919923994106894"),
             ("speed_note_count", "214.2687014627389"),
             ("speed_top_weighted_slider_factor", "0.11710102019561938"),
-            ("star_rating", "7.533990802127545"),
+            ("star_rating", "7.533990802127542"),
         ],
         performance: &[
             ("accuracy", Some("6.693319091586246")),
@@ -3348,7 +3348,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "1.4105279274681755"),
             ("speed_note_count", "134.14101961184915"),
             ("speed_top_weighted_slider_factor", "0.09803147916321522"),
-            ("star_rating", "5.974245360057928"),
+            ("star_rating", "5.97424536005793"),
         ],
         performance: &[
             ("accuracy", Some("10.48401655842087")),
@@ -3497,7 +3497,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "0.4110816783194774"),
             ("speed_note_count", "58.28298583069382"),
             ("speed_top_weighted_slider_factor", "20.82029884853499"),
-            ("star_rating", "3.9247535832911056"),
+            ("star_rating", "3.924753583291105"),
         ],
         performance: &[
             ("accuracy", Some("17.54931359243787")),
@@ -3572,7 +3572,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "0.3088498852943682"),
             ("speed_note_count", "46.28630523685775"),
             ("speed_top_weighted_slider_factor", "18.716854102589473"),
-            ("star_rating", "3.047657826496889"),
+            ("star_rating", "3.04765782649689"),
         ],
         performance: &[
             ("accuracy", Some("3.551999291257421")),
@@ -3684,7 +3684,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.5256702012771504"),
             ("speed_note_count", "254.01260552391284"),
             ("speed_top_weighted_slider_factor", "1.471066623075417"),
-            ("star_rating", "9.039935124503353"),
+            ("star_rating", "9.039935124503351"),
         ],
         performance: &[
             ("accuracy", Some("2.4107696776469854")),
@@ -3721,7 +3721,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.5257714514404035"),
             ("speed_note_count", "254.03877276278772"),
             ("speed_top_weighted_slider_factor", "1.471717400821292"),
-            ("star_rating", "10.502119673454349"),
+            ("star_rating", "10.502119673454347"),
         ],
         performance: &[
             ("accuracy", Some("2.4107696776469854")),
@@ -3833,7 +3833,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.5256702012771504"),
             ("speed_note_count", "254.01260552391284"),
             ("speed_top_weighted_slider_factor", "1.471066623075417"),
-            ("star_rating", "10.366494673786358"),
+            ("star_rating", "10.366494673786361"),
         ],
         performance: &[
             ("accuracy", Some("2.4107696776469854")),
@@ -3982,7 +3982,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.7060882833289637"),
             ("speed_note_count", "356.8751114532829"),
             ("speed_top_weighted_slider_factor", "0.09346152726104419"),
-            ("star_rating", "9.813285137604657"),
+            ("star_rating", "9.813285137604655"),
         ],
         performance: &[
             ("accuracy", Some("2.4058211078651124")),
@@ -4094,7 +4094,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.7042282941285163"),
             ("speed_note_count", "355.17824007641434"),
             ("speed_top_weighted_slider_factor", "0.09224499881669514"),
-            ("star_rating", "9.904271524487509"),
+            ("star_rating", "9.904271524487507"),
         ],
         performance: &[
             ("accuracy", Some("2.4058211078651124")),
@@ -4169,7 +4169,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.7042282941285163"),
             ("speed_note_count", "355.17824007641434"),
             ("speed_top_weighted_slider_factor", "0.09224499881669514"),
-            ("star_rating", "10.39023269223803"),
+            ("star_rating", "10.390232692238031"),
         ],
         performance: &[
             ("accuracy", Some("2.4058211078651124")),
@@ -4280,7 +4280,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.5469161449992823"),
             ("speed_note_count", "97.4040295936986"),
             ("speed_top_weighted_slider_factor", "0.3903282496191245"),
-            ("star_rating", "4.885464568697354"),
+            ("star_rating", "4.885464568697355"),
         ],
         performance: &[
             ("accuracy", Some("74.83816870145556")),
@@ -4355,7 +4355,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "1.6988456574786266"),
             ("speed_note_count", "88.10568309175105"),
             ("speed_top_weighted_slider_factor", "0.3802540695631767"),
-            ("star_rating", "3.5832054037422445"),
+            ("star_rating", "3.583205403742244"),
         ],
         performance: &[
             ("accuracy", Some("27.135818034263835")),
@@ -4467,7 +4467,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.4917265153109014"),
             ("speed_note_count", "183.0639785973236"),
             ("speed_top_weighted_slider_factor", "0.536191641231213"),
-            ("star_rating", "6.004027372552199"),
+            ("star_rating", "6.004027372552197"),
         ],
         performance: &[
             ("accuracy", Some("98.99847982709288")),
@@ -4616,7 +4616,7 @@ pub const EXT_REFS: &[ExtRef] = &[
             ("speed_difficulty", "2.4917265153109014"),
             ("speed_note_count", "183.0639785973236"),
             ("speed_top_weighted_slider_factor", "0.536191641231213"),
-            ("star_rating", "7.03625841366586"),
+            ("star_rating", "7.036258413665859"),
         ],
         performance: &[
             ("accuracy", Some("98.99847982709288")),
