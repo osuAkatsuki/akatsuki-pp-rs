@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use crate::{
     any::difficulty::{
         object::{HasStartTime, IDifficultyObject},
@@ -111,5 +112,5 @@ impl Strain {
 }
 
 fn apply_decay(value: f64, delta_time: f64, decay_base: f64) -> f64 {
-    value * f64::powf(decay_base, delta_time / 1000.0)
+    value * powf(decay_base, delta_time / 1000.0)
 }

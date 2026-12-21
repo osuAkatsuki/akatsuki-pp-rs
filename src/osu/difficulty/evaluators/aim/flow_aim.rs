@@ -2,7 +2,9 @@ use rosu_map::util::Pos;
 
 use crate::{
     any::difficulty::object::IDifficultyObject,
-    osu::difficulty::{evaluators::aim::snap_aim::SnapAimEvaluator, object::OsuDifficultyObject},
+    osu::difficulty::{
+        evaluators::aim::snap_aim::SnapAimEvaluator, object::OsuDifficultyObject, powf,
+    },
     util::{difficulty as diff_utils, float_ext::FloatExt},
 };
 
@@ -138,7 +140,7 @@ impl FlowAimEvaluator {
 
         // * Final velocity is being raised to a power because flow difficulty scales harder with
         // * both high distance and time, and we want to account for that.
-        flow_difficulty = f64::powf(flow_difficulty, 1.45);
+        flow_difficulty = powf(flow_difficulty, 1.45);
 
         // * Reduce difficulty for low spacing since spacing below radius is always to be flowed
         flow_difficulty

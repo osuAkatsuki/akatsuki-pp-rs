@@ -1,4 +1,7 @@
-use std::f64::consts::{E, PI};
+use std::{
+    f64::consts::{E, PI},
+    hint,
+};
 
 use crate::util::float_ext::FloatExt;
 
@@ -41,14 +44,29 @@ pub fn pow(x: f64, exponent: i32) -> f64 {
         4 => x * x * x * x,
         // * This is the largest value used in diffcalc right now.
         5 => x * x * x * x * x,
-        _ => x.powf(f64::from(exponent)),
+        _ => powf(x, f64::from(exponent)),
     }
 }
 
-pub fn norm<const N: usize>(p: f64, values: [f64; N]) -> f64 {
-    let sum: f64 = values.into_iter().map(|x| f64::powf(x, p)).sum();
+/// [`pow`] for a count, such as a number of misses.
+pub fn pow_count(x: f64, count: u32) -> f64 {
+    i32::try_from(count).map_or_else(|_| powf(x, f64::from(count)), |count| pow(x, count))
+}
 
-    f64::powf(sum, 1.0 / p)
+/// osu!'s `Math.Pow`, and its `DiffUtils.Pow` with a floating-point exponent: the C library's `pow`.
+///
+/// The optimizer replaces `f64::powf` with cheaper operations for some constant arguments, such as
+/// `x * x` for an exponent of 2, `sqrt` for 0.5 or `exp2` for a base of 2, and those can round the
+/// last bit differently from `pow`. Hiding the arguments from it keeps the call to `pow`.
+#[expect(clippy::disallowed_methods, reason = "the one call of `f64::powf`")]
+pub fn powf(x: f64, exponent: f64) -> f64 {
+    f64::powf(hint::black_box(x), hint::black_box(exponent))
+}
+
+pub fn norm<const N: usize>(p: f64, values: [f64; N]) -> f64 {
+    let sum: f64 = values.into_iter().map(|x| powf(x, p)).sum();
+
+    powf(sum, 1.0 / p)
 }
 
 pub fn bell_curve(x: f64, mean: f64, width: f64, multiplier: Option<f64>) -> f64 {

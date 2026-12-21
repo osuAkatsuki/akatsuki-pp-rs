@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use crate::{
     GameMods,
     mania::{ManiaDifficultyAttributes, ManiaPerformanceAttributes, ManiaScoreState},
@@ -43,7 +44,7 @@ impl ManiaPerformanceCalculator<'_> {
 
     fn compute_difficulty_value(&self) -> f64 {
         // * Star rating to pp curve
-        8.0 * f64::powf(f64::max(self.attrs.stars - 0.15, 0.05), 2.2)
+        8.0 * powf(f64::max(self.attrs.stars - 0.15, 0.05), 2.2)
              // * From 80% accuracy, 1/20th of total pp is awarded per additional 1% accuracy
              * f64::max(0.0, 5.0 * self.calculate_custom_accuracy() - 4.0)
              // * Length bonus, capped at 1500 notes

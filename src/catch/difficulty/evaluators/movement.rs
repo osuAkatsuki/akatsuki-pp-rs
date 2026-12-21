@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use crate::{
     any::difficulty::object::IDifficultyObject,
     catch::difficulty::object::CatchDifficultyObject,
@@ -20,7 +21,7 @@ impl MovementEvaluator {
 
         let weighted_strain_time = curr.strain_time + 13.0 + (3.0 / clock_rate);
 
-        let mut distance_addition = f64::powf(f64::from(f32::abs(curr.dist_moved)), 1.3) / 510.0;
+        let mut distance_addition = powf(f64::from(f32::abs(curr.dist_moved)), 1.3) / 510.0;
         let sqrt_strain = f64::sqrt(weighted_strain_time);
 
         let mut edge_dash_bonus: f64 = 0.0;
@@ -57,7 +58,7 @@ impl MovementEvaluator {
         }
 
         // * Linear spacing nerf.
-        let mut linear_spacing_count: f64 = 0.0;
+        let mut linear_spacing_count = 0;
 
         for i in 0..10 {
             let Some(catch_prev_obj) = curr.previous(i, diff_objects) else {
@@ -83,10 +84,10 @@ impl MovementEvaluator {
                 break;
             }
 
-            linear_spacing_count += 1.0;
+            linear_spacing_count += 1;
         }
 
-        distance_addition *= f64::powf(0.7, linear_spacing_count);
+        distance_addition *= diff_utils::pow(0.7, linear_spacing_count);
 
         // * Bonus for edge dashes.
         if curr.last_object.dist_to_hyper_dash <= 20.0 {
@@ -98,7 +99,7 @@ impl MovementEvaluator {
             distance_addition *= 1.0
                 + edge_dash_bonus
                     * f64::from((20.0 - curr.last_object.dist_to_hyper_dash) / 20.0)
-                    * f64::powf(f64::min(curr.strain_time * clock_rate, 265.0) / 265.0, 1.5);
+                    * powf(f64::min(curr.strain_time * clock_rate, 265.0) / 265.0, 1.5);
         }
 
         let last_exact_dist_moved = catch_last_obj.map_or(0.0, |obj| obj.exact_dist_moved);

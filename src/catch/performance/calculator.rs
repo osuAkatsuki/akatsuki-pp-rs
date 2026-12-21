@@ -1,3 +1,4 @@
+use crate::util::difficulty::{pow_count, powf};
 use crate::{
     GameMods,
     catch::{CatchDifficultyAttributes, CatchPerformanceAttributes, CatchScoreState},
@@ -26,7 +27,7 @@ impl CatchPerformanceCalculator<'_> {
         let max_combo = attrs.max_combo();
 
         // Relying heavily on aim
-        let mut pp = (5.0 * (stars / 0.0049).max(1.0) - 4.0).powf(2.0) / 100_000.0;
+        let mut pp = powf(5.0 * (stars / 0.0049).max(1.0) - 4.0, 2.0) / 100_000.0;
 
         let mut combo_hits = self.combo_hits();
 
@@ -44,11 +45,11 @@ impl CatchPerformanceCalculator<'_> {
         pp *= len_bonus;
 
         // Penalize misses exponentially
-        pp *= 0.97_f64.powf(f64::from(self.state.hitresults.misses));
+        pp *= pow_count(0.97, self.state.hitresults.misses);
 
         // Combo scaling
         if self.state.max_combo > 0 {
-            pp *= (f64::from(self.state.max_combo).powf(0.35) / f64::from(max_combo).powf(0.35))
+            pp *= (powf(f64::from(self.state.max_combo), 0.35) / powf(f64::from(max_combo), 0.35))
                 .min(1.0);
         }
 
@@ -82,7 +83,7 @@ impl CatchPerformanceCalculator<'_> {
         }
 
         // Accuracy scaling
-        pp *= self.state.hitresults.accuracy().powf(5.5);
+        pp *= powf(self.state.hitresults.accuracy(), 5.5);
 
         // NF penalty
         if self.mods.nf() {

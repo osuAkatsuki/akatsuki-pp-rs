@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use crate::{
     GameMods,
     any::difficulty::{
@@ -74,7 +75,7 @@ impl Flashlight {
         let mut difficulty = self.evaluator.evaluate_diff_of(curr, objects, &self.mods);
 
         if self.mods.td() {
-            difficulty = f64::powf(difficulty, 0.9);
+            difficulty = powf(difficulty, 0.9);
         }
 
         if let Some(attraction_strength) = self.mods.attraction_strength() {

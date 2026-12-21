@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use std::cmp;
 
 use crate::{
@@ -117,7 +118,7 @@ impl FlashlightEvaluator {
             let pixel_travel_dist = osu_curr.lazy_travel_dist / self.scaling_factor;
 
             // * Reward sliders based on velocity.
-            slider_bonus = f64::powf(
+            slider_bonus = powf(
                 f64::max(
                     0.0,
                     pixel_travel_dist / osu_curr.travel_time - Self::MIN_VELOCITY,

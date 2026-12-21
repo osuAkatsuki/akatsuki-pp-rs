@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use crate::{
     any::difficulty::object::IDifficultyObject, osu::difficulty::object::OsuDifficultyObject,
     util::difficulty as diff_utils,
@@ -54,6 +55,6 @@ impl SpeedEvaluator {
     }
 
     fn high_bpm_bonus(ms: f64) -> f64 {
-        1.0 / (1.0 - f64::powf(0.3, ms / 1000.0))
+        1.0 / (1.0 - powf(0.3, ms / 1000.0))
     }
 }

@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use core::f64;
 
 use crate::{
@@ -129,7 +130,7 @@ impl Aim {
 
         if self.mods.td() {
             // * we don't adjust agility here since agility represents TD difficulty in a decent enough way
-            snap_difficulty_new = f64::powf(snap_difficulty_new, 0.89);
+            snap_difficulty_new = powf(snap_difficulty_new, 0.89);
             combined_snap_difficulty = diff_utils::norm(
                 Self::COMBINED_SNAP_NORM_EXPONENT,
                 [snap_difficulty_new, agility_difficulty],
@@ -284,7 +285,7 @@ fn aim_difficulty_value(
         let start_time = time;
         let end_time = time + strain.section_length / max_section_length;
 
-        let weight = f64::powf(decay_weight, start_time) - f64::powf(decay_weight, end_time);
+        let weight = powf(decay_weight, start_time) - powf(decay_weight, end_time);
 
         difficulty += strain.value * weight;
         time = end_time;

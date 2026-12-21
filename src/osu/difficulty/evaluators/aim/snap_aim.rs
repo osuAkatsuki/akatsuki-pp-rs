@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use crate::{
     any::difficulty::object::IDifficultyObject,
     osu::difficulty::object::OsuDifficultyObject,
@@ -124,12 +125,12 @@ impl SnapAimEvaluator {
 
             // * Rescaling velocity for the wide angle bonus
             let mut wide_angle_curr_vel = curr_dist
-                / f64::powf(
+                / powf(
                     osu_curr_obj.adjusted_delta_time,
                     Self::WIDE_ANGLE_TIME_SCALE,
                 );
             let wide_angle_prev_vel = prev_dist
-                / f64::powf(
+                / powf(
                     osu_last_obj.adjusted_delta_time,
                     Self::WIDE_ANGLE_TIME_SCALE,
                 );
@@ -139,7 +140,7 @@ impl SnapAimEvaluator {
                 wide_angle_curr_vel = f64::max(
                     wide_angle_curr_vel,
                     slider_dist
-                        / f64::powf(
+                        / powf(
                             osu_curr_obj.adjusted_delta_time,
                             Self::WIDE_ANGLE_TIME_SCALE,
                         ),
@@ -170,7 +171,7 @@ impl SnapAimEvaluator {
             // * https://www.desmos.com/calculator/dp0v0nvowc
             let wiggle_bonus = velocity_influence
                 * diff_utils::smootherstep(curr_dist, f64::from(RADIUS), f64::from(DIAMETER))
-                * f64::powf(
+                * powf(
                     diff_utils::reverse_lerp(
                         curr_dist,
                         f64::from(DIAMETER * 3),
@@ -184,7 +185,7 @@ impl SnapAimEvaluator {
                     f64::to_radians(60.0),
                 )
                 * diff_utils::smootherstep(prev_dist, f64::from(RADIUS), f64::from(DIAMETER))
-                * f64::powf(
+                * powf(
                     diff_utils::reverse_lerp(
                         prev_dist,
                         f64::from(DIAMETER * 3),
@@ -248,7 +249,7 @@ impl SnapAimEvaluator {
             snap_difficulty += if slider_bonus < 1.0 {
                 slider_bonus
             } else {
-                f64::powf(slider_bonus, 0.75)
+                powf(slider_bonus, 0.75)
             } * Self::SLIDER_MULTIPLIER;
         }
 
@@ -261,7 +262,7 @@ impl SnapAimEvaluator {
     }
 
     fn high_bpm_bonus(ms: f64) -> f64 {
-        1.0 / (1.0 - f64::powf(0.03, (ms / 1000.0).powf(0.65)))
+        1.0 / (1.0 - powf(0.03, powf(ms / 1000.0, 0.65)))
     }
 
     fn vector_angle_repetition<'a>(

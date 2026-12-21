@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use crate::{
     any::difficulty::object::IDifficultyObject, osu::difficulty::object::OsuDifficultyObject,
     util::difficulty as diff_utils,
@@ -167,7 +168,7 @@ impl RhythmEvaluator {
                             diff_utils::logistic(f64::from(island.delta), 58.33, 0.24, Some(2.75));
                         effective_difficulty *= f64::min(
                             3.0 / f64::from(existing_island.occurrences),
-                            f64::powf(1.0 / f64::from(existing_island.occurrences), power),
+                            powf(1.0 / f64::from(existing_island.occurrences), power),
                         );
 
                         found = true;

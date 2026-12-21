@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use std::borrow::Cow;
 
 use rosu_map::util::Pos;
@@ -167,7 +168,7 @@ impl<'a> OsuDifficultyObject<'a> {
             2,
         );
 
-        1.0 - f64::powf(speed_ratio, distance_factor * (1.0 - window_ratio))
+        1.0 - powf(speed_ratio, distance_factor * (1.0 - window_ratio))
     }
 
     fn set_distances(
@@ -181,7 +182,7 @@ impl<'a> OsuDifficultyObject<'a> {
         if let OsuObjectKind::Slider(ref slider) = self.base.kind {
             // * Bonus for repeat sliders until a better per nested object strain system can be achieved.
             self.travel_dist =
-                self.lazy_travel_dist * (slider.repeat_count() as f64).powf(0.3).max(1.0);
+                self.lazy_travel_dist * powf(slider.repeat_count() as f64, 0.3).max(1.0);
 
             self.travel_time =
                 (self.lazy_travel_time / clock_rate).max(OsuDifficultyObject::MIN_DELTA_TIME);

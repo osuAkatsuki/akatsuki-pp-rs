@@ -1,3 +1,4 @@
+use crate::util::difficulty::powf;
 use crate::{
     any::difficulty::object::IDifficultyObject, osu::difficulty::object::OsuDifficultyObject,
 };
@@ -26,7 +27,7 @@ impl AgilityEvaluator {
 
         let mut agility_diff = dist_scaled * 1000.0 / osu_curr_obj.adjusted_delta_time;
 
-        agility_diff *= osu_curr_obj.small_circle_bonus.powf(1.5);
+        agility_diff *= powf(osu_curr_obj.small_circle_bonus, 1.5);
 
         agility_diff *= Self::high_bpm_bonus(osu_curr_obj.adjusted_delta_time);
 
@@ -34,6 +35,6 @@ impl AgilityEvaluator {
     }
 
     fn high_bpm_bonus(ms: f64) -> f64 {
-        1.0 / (1.0 - f64::powf(0.2, ms / 1000.0))
+        1.0 / (1.0 - powf(0.2, ms / 1000.0))
     }
 }
