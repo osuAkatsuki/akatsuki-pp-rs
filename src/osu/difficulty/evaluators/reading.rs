@@ -12,7 +12,6 @@ pub struct ReadingEvaluator {
     // Maps from OsuHitObject.TimePreempt
     time_preempt: f64,
     // Maps from OsuHitObject.TimeFadeIn
-    time_fade_in: f64,
 }
 
 impl ReadingEvaluator {
@@ -31,11 +30,10 @@ impl ReadingEvaluator {
     const MINIMUM_ANGLE_RELEVANCY_TIME: f64 = 2000.0; // * 2 seconds
     const MAXIMUM_ANGLE_RELEVANCY_TIME: f64 = 200.0;
 
-    pub const fn new(preempt: f64, time_preempt: f64, time_fade_in: f64) -> Self {
+    pub const fn new(preempt: f64, time_preempt: f64) -> Self {
         Self {
             preempt,
             time_preempt,
-            time_fade_in,
         }
     }
 
@@ -179,12 +177,7 @@ impl ReadingEvaluator {
         if let Some(prev_obj) = curr_obj.previous(0, diff_objects)
             && FloatExt::eq(curr_obj.lazy_jump_dist, 0.0)
             && FloatExt::eq(
-                curr_obj.opacity_at(
-                    prev_obj.base.start_time,
-                    true,
-                    self.time_preempt,
-                    self.time_fade_in,
-                ),
+                curr_obj.opacity_at(prev_obj.base.start_time, true, self.time_preempt),
                 0.0,
             )
             && prev_obj.start_time > curr_obj.start_time - self.preempt
@@ -211,12 +204,8 @@ impl ReadingEvaluator {
                 break;
             }
 
-            let mut loop_difficulty = curr_obj.opacity_at(
-                loop_obj.base.start_time,
-                false,
-                self.time_preempt,
-                self.time_fade_in,
-            );
+            let mut loop_difficulty =
+                curr_obj.opacity_at(loop_obj.base.start_time, false, self.time_preempt);
 
             // * When aiming an object small distances mean previous objects may be cheesed, so it doesn't matter whether they were arranged confusingly.
             loop_difficulty *= diff_utils::smootherstep(
@@ -253,12 +242,9 @@ impl ReadingEvaluator {
             let delta_time = hit_obj.start_time - curr_obj.start_time;
             let time_nerf_factor = Self::get_time_nerf_factor(delta_time);
 
-            visible_object_count += hit_obj.opacity_at(
-                curr_obj.base.start_time,
-                false,
-                self.time_preempt,
-                self.time_fade_in,
-            ) * time_nerf_factor;
+            visible_object_count +=
+                hit_obj.opacity_at(curr_obj.base.start_time, false, self.time_preempt)
+                    * time_nerf_factor;
 
             forwards_idx += 1;
         }

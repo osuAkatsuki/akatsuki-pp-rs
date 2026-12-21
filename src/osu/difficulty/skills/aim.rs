@@ -15,7 +15,6 @@ use crate::{
     },
     util::{
         difficulty::{self as diff_utils, lerp},
-        float_ext::FloatExt,
         traits::{IEnumerable, IOrderedEnumerable},
     },
 };
@@ -157,7 +156,7 @@ impl Aim {
         // * This logistic function is a solution, which fits nicely with the general idea of interpolation and provides a tuneable constant
         const K: f64 = 7.27;
 
-        if FloatExt::eq(ratio, 0.0) {
+        if ratio == 0.0 {
             return 0.0;
         }
 
@@ -175,14 +174,14 @@ impl Aim {
 
         let max_slider_strain = self.slider_strains.iter().copied().fold(0.0, f64::max);
 
-        if FloatExt::eq(max_slider_strain, 0.0) {
+        if max_slider_strain == 0.0 {
             return 0.0;
         }
 
         self.slider_strains
             .iter()
             .copied()
-            .map(|strain| 1.0 / (1.0 + f64::exp(-((strain / max_slider_strain) * 12.0 - 6.0))))
+            .map(|strain| diff_utils::logistic(strain / max_slider_strain, 0.5, 12.0, None))
             .sum()
     }
 
@@ -200,7 +199,6 @@ impl Aim {
     pub fn cloned_difficulty_value(&self) -> f64 {
         let peaks = Self::get_current_strain_peaks(
             self.skill_strain_peaks.clone(),
-            self.skill_total_length,
             self.skill_current_section_peak,
             self.skill_current_section_begin,
             self.skill_current_section_end,

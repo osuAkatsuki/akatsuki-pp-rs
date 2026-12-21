@@ -17,7 +17,7 @@ define_skill! {
         evaluator: FlashlightEvaluator,
     }
 
-    pub fn new(mods: &GameMods, total_objects: i32, overall_difficulty: f64, radius: f64, time_preempt: f64, time_fade_in: f64) -> Self {
+    pub fn new(mods: &GameMods, total_objects: i32, overall_difficulty: f64, radius: f64, time_preempt: f64) -> Self {
         let scaling_factor = 52.0 / radius;
 
         Self {
@@ -25,7 +25,7 @@ define_skill! {
             total_objects: total_objects,
             mods: mods.clone(),
             overall_difficulty: overall_difficulty,
-            evaluator: FlashlightEvaluator::new(scaling_factor, time_preempt, time_fade_in),
+            evaluator: FlashlightEvaluator::new(scaling_factor, time_preempt),
         }
     }
 }

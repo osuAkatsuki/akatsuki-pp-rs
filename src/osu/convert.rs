@@ -69,7 +69,9 @@ pub fn convert_objects(
             .for_each(OsuObject::reflect_both_axes),
     }
 
-    let stack_threshold = time_preempt * f64::from(map.stack_leniency);
+    // * osu!'s `calculateStackThreshold`: an integer preempt times the stack leniency, in single
+    // * precision. 450 * 0.7 is then exactly 315, which decides stacks at that distance.
+    let stack_threshold = (time_preempt as i32) as f32 * map.stack_leniency;
 
     if map.version >= 6 {
         stacking(&mut osu_objects, stack_threshold);
@@ -86,7 +88,7 @@ pub fn convert_objects(
 
 const STACK_DISTANCE: f32 = 3.0;
 
-fn stacking(hit_objects: &mut [OsuObject], stack_threshold: f64) {
+fn stacking(hit_objects: &mut [OsuObject], stack_threshold: f32) {
     let mut extended_start_idx = 0;
 
     let Some(extended_end_idx) = hit_objects.len().checked_sub(1) else {
@@ -125,7 +127,11 @@ fn stacking(hit_objects: &mut [OsuObject], stack_threshold: f64) {
                     continue;
                 }
 
-                if hit_objects[obj_i_idx].start_time - hit_objects[n].end_time() > stack_threshold {
+                // * osu! compares whole milliseconds here.
+                if (hit_objects[obj_i_idx].start_time as i32 - hit_objects[n].end_time() as i32)
+                    as f32
+                    > stack_threshold
+                {
                     break; // * We are no longer within stacking range of the previous object.
                 }
 
@@ -186,7 +192,9 @@ fn stacking(hit_objects: &mut [OsuObject], stack_threshold: f64) {
                     continue;
                 }
 
-                if hit_objects[obj_i_idx].start_time - hit_objects[n].start_time > stack_threshold {
+                if hit_objects[obj_i_idx].start_time - hit_objects[n].start_time
+                    > f64::from(stack_threshold)
+                {
                     break; // * We are no longer within stacking range of the previous object.
                 }
 
@@ -203,7 +211,7 @@ fn stacking(hit_objects: &mut [OsuObject], stack_threshold: f64) {
     }
 }
 
-fn old_stacking(hit_objects: &mut [OsuObject], stack_threshold: f64) {
+fn old_stacking(hit_objects: &mut [OsuObject], stack_threshold: f32) {
     for i in 0..hit_objects.len() {
         if hit_objects[i].stack_height != 0 && !hit_objects[i].is_slider() {
             continue;
@@ -237,7 +245,7 @@ fn old_stacking(hit_objects: &mut [OsuObject], stack_threshold: f64) {
         let mut slider_stack = 0;
 
         for j in i + 1..hit_objects.len() {
-            if hit_objects[j].start_time - stack_threshold > start_time {
+            if hit_objects[j].start_time - f64::from(stack_threshold) > start_time {
                 break;
             }
 

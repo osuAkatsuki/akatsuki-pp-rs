@@ -10,7 +10,6 @@ use crate::{
 pub struct FlashlightEvaluator {
     scaling_factor: f64,
     time_preempt: f64,
-    time_fade_in: f64,
 }
 
 impl FlashlightEvaluator {
@@ -22,11 +21,10 @@ impl FlashlightEvaluator {
 
     const MIN_ANGLE_MULTIPLIER: f64 = 0.2;
 
-    pub const fn new(scaling_factor: f64, time_preempt: f64, time_fade_in: f64) -> Self {
+    pub const fn new(scaling_factor: f64, time_preempt: f64) -> Self {
         Self {
             scaling_factor,
             time_preempt,
-            time_fade_in,
         }
     }
 
@@ -82,7 +80,6 @@ impl FlashlightEvaluator {
                                 curr_hit_obj.start_time,
                                 mods.hd_full_fade(),
                                 self.time_preempt,
-                                self.time_fade_in,
                             ));
 
                 flashlight_difficulty +=

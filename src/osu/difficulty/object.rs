@@ -8,7 +8,9 @@ use crate::{
     util::difficulty as diff_utils,
 };
 
-use super::{HD_FADE_OUT_DURATION_MULTIPLIER, scaling_factor::ScalingFactor};
+use super::{
+    HD_FADE_IN_DURATION_MULTIPLIER, HD_FADE_OUT_DURATION_MULTIPLIER, scaling_factor::ScalingFactor,
+};
 
 pub struct OsuDifficultyObject<'a> {
     pub idx: usize,
@@ -106,7 +108,7 @@ impl<'a> OsuDifficultyObject<'a> {
         this
     }
 
-    pub fn opacity_at(&self, time: f64, hidden: bool, time_preempt: f64, time_fade_in: f64) -> f64 {
+    pub fn opacity_at(&self, time: f64, hidden: bool, time_preempt: f64) -> f64 {
         if time > self.base.start_time {
             // * Consider a hitobject as being invisible when its start time is passed.
             // * In reality the hitobject will be visible beyond its start time up until its hittable window has passed,
@@ -120,7 +122,13 @@ impl<'a> OsuDifficultyObject<'a> {
         let fade_in_duration = 400.0 * f64::min(1.0, time_preempt / OsuObject::PREEMPT_MIN);
 
         if hidden {
-            // * Taken from OsuModHidden.
+            // * Taken from OsuModHidden, which shortens the fade-in of every object but
+            // * sliders, as osu!stable does.
+            let time_fade_in = if self.base.is_slider() {
+                fade_in_duration
+            } else {
+                time_preempt * HD_FADE_IN_DURATION_MULTIPLIER
+            };
             let fade_out_start_time = self.base.start_time - time_preempt + time_fade_in;
             let fade_out_duration = time_preempt * HD_FADE_OUT_DURATION_MULTIPLIER;
 
