@@ -314,13 +314,15 @@ impl<'map> Performance<'map> {
     /// Defaults to `true`.
     ///
     /// This affects internal accuracy calculation because lazer considers
-    /// slider heads for accuracy whereas stable does not.
+    /// slider heads for accuracy whereas stable does not. In osu!taiko it
+    /// affects the bonus for Hidden, which is smaller on lazer.
     ///
-    /// Only relevant for osu!standard and osu!mania.
+    /// Irrelevant for osu!catch.
     pub fn lazer(self, lazer: bool) -> Self {
         match self {
             Self::Osu(o) => Self::Osu(o.lazer(lazer)),
-            Self::Taiko(_) | Self::Catch(_) => self,
+            Self::Taiko(t) => Self::Taiko(t.lazer(lazer)),
+            Self::Catch(_) => self,
             Self::Mania(m) => Self::Mania(m.lazer(lazer)),
         }
     }

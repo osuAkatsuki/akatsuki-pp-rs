@@ -110,6 +110,16 @@ fn basic_taiko() {
     };
 }
 
+/// osu!stable plays get the full bonus for Hidden, which osu! reduces for lazer plays without `CL`.
+#[test]
+fn stable_taiko_hidden() {
+    let map = Beatmap::from_path(common::TAIKO).unwrap();
+    let pp = |lazer| map.performance().mods(HD).lazer(lazer).calculate().pp();
+
+    assert_eq_float(pp(false), 140.87346309004124);
+    assert_eq_float(pp(true), 138.19467202359527);
+}
+
 #[test]
 fn convert_taiko() {
     test_cases! {
