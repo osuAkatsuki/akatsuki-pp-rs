@@ -122,6 +122,19 @@ impl<'map> TaikoPerformance<'map> {
         self
     }
 
+    /// Whether the calculated attributes belong to an osu!lazer or osu!stable
+    /// score.
+    ///
+    /// Defaults to `true`.
+    ///
+    /// Without the `CL` mod, lazer scores get a smaller bonus for Hidden than
+    /// stable scores, because lazer's playfield can be made wider.
+    pub fn lazer(mut self, lazer: bool) -> Self {
+        self.difficulty = self.difficulty.lazer(lazer);
+
+        self
+    }
+
     /// Specify the max combo of the play.
     pub const fn combo(mut self, combo: u32) -> Self {
         self.combo = Some(combo);
